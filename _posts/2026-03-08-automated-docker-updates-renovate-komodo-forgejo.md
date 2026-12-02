@@ -4,7 +4,9 @@ date: 2026-03-08
 categories: [self-hosting, docker, homelab]
 tags: [renovate, forgejo, komodo, docker, automation, git]
 description: "A complete walkthrough of setting up Renovate bot with a self-hosted Forgejo instance and Komodo to automatically track and update Docker Compose image tags across a homelab."
-image: /assets/img/posts/automated-docker-updates-renovate-komodo-forgejo/docker_updates_komodo_forgejo_renovate.webp
+image:
+  path: /assets/img/posts/automated-docker-updates-renovate-komodo-forgejo/cover.webp
+  alt: "A cloaked traveler with a checklist watches a worker send a train of crates down the line"
 ---
 
 Keeping Docker containers up to date across multiple hosts is one of those tasks that's easy to neglect. Manual tracking doesn't scale, and tools like Watchtower/Dockcheck that blindly pull `:latest` can be a recipe for unexpected breakage. A better approach is to pin every image to a specific semver tag and automate the process of opening pull requests when new versions are available. With this approach, you *know* if there are breaking changes before you upgrade.
@@ -19,6 +21,9 @@ The overall flow looks like this:
 2. Renovate runs on a schedule, scans the compose files for image tags, checks registries for newer versions, and opens PRs when it finds them
 3. You review and merge the PR in Forgejo
 4. A webhook fires from Forgejo to Komodo, triggering a procedure that pulls the new image and redeploys the stack
+
+![Hand-drawn diagram: Forgejo repo, Renovate opens a PR when a new image is detected, Komodo auto-deploys the update to the homelab server](/assets/img/posts/automated-docker-updates-renovate-komodo-forgejo/docker_updates_komodo_forgejo_renovate.webp)
+_Forgejo, Renovate and Komodo working together_
 
 The compose files themselves are managed through a symlink pattern to avoid conflicts with container data directories, which is worth understanding before diving in.
 
