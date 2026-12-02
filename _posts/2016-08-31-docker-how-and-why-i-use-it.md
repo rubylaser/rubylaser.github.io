@@ -2,7 +2,9 @@
 title: 'Docker – How and why I use it'
 date: '2016-08-31T14:49:14-04:00'
 permalink: /docker-how-and-why-i-use-it/
-image: /assets/img/posts/docker-how-and-why-i-use-it/docker-part-duex-copy.jpg
+image:
+  path: /assets/img/posts/docker-how-and-why-i-use-it/cover.webp
+  alt: "A cloaked traveler watches a crane load identical crates onto a boat at a harbor"
 categories: [docker]
 tags: [popular]
 ---
