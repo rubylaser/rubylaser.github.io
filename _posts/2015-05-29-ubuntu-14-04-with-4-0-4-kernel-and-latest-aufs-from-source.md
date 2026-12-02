@@ -2,7 +2,9 @@
 title: 'Ubuntu 14.04 with 4.0.4 kernel and latest AUFS from source'
 date: '2015-05-29T19:22:09-04:00'
 permalink: /ubuntu-14-04-with-4-0-4-kernel-and-latest-aufs-from-source/
-image: /assets/img/posts/ubuntu-14-04-with-4-0-4-kernel-and-latest-aufs-from-source/404_kernel.jpg
+image:
+  path: /assets/img/posts/ubuntu-14-04-with-4-0-4-kernel-and-latest-aufs-from-source/cover.webp
+  alt: "Terminal showing the AUFS kernel patch, make menuconfig and a make-kpkg build of Linux 4.0.4"
 categories: [aufs, pooling, compile]
 ---
 
