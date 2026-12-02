@@ -2,7 +2,9 @@
 title: 'New Disk Stress Test'
 date: '2013-07-14T22:35:04-04:00'
 permalink: /new-disk-stress-test/
-image: /assets/img/posts/new-disk-stress-test/dsc_0057.jpg
+image:
+  path: /assets/img/posts/new-disk-stress-test/cover.webp
+  alt: "Terminal showing disk_tester.sh running SMART checks and badblocks passes on /dev/sdh"
 categories: [disk, linux, raid, ubuntu]
 ---
 
