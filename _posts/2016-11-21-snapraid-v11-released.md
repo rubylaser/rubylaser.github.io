@@ -2,7 +2,7 @@
 title: 'SnapRAID v11 Released'
 date: '2016-11-21T20:17:31-05:00'
 permalink: /snapraid-v11-released/
-image: /wp-content/uploads/2016/11/snapraidv11.jpg
+image: /assets/img/posts/snapraid-v11-released/snapraidv11.jpg
 categories: [raid]
 ---
 

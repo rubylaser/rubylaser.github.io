@@ -3,7 +3,7 @@ title: "Drive-Temp Fan Control on a Supermicro H12 with a Passed-Through HBA"
 date: 2026-08-13 11:00:00 -0400
 categories: [homelab, hardware]
 tags: [supermicro, ipmi, fan-control, proxmox, hba, jbod, bash, homelab]
-image: /assets/images/posts/supermicro-fans/supermicro_fans.webp
+image: /assets/img/posts/ipmi-drive-temp-fan-control/supermicro_fans.webp
 ---
 
 My drives were running in the mid-40s. Not dangerous, but warmer than I wanted, and the only

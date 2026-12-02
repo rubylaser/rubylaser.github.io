@@ -2,7 +2,7 @@
 title: 'New Disk Stress Test'
 date: '2013-07-14T22:35:04-04:00'
 permalink: /new-disk-stress-test/
-image: /wp-content/uploads/2013/10/dsc_0057.jpg
+image: /assets/img/posts/new-disk-stress-test/dsc_0057.jpg
 categories: [disk, linux, raid, ubuntu]
 ---
 

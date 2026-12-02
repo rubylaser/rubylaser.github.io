@@ -3,7 +3,7 @@ title: "From Nginx Proxy Manager to Traefik + CrowdSec (A Hardened, VPN-First Se
 date: 2026-01-11
 categories: [homelab, docker, networking]
 tags: [traefik, crowdsec, cloudflare, wireguard, docker, reverse-proxy]
-image: /wp-content/uploads/images/traefik_dashboard.webp
+image: /assets/img/posts/traefik-crowdsec/traefik_dashboard.webp
 ---
 # What I Was Actually Solving
 

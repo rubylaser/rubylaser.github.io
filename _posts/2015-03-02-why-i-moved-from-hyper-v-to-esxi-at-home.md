@@ -2,7 +2,7 @@
 title: 'Why I Moved from Hyper-V to ESXi at home'
 date: '2015-03-02T18:32:12-05:00'
 permalink: /why-i-moved-from-hyper-v-to-esxi-at-home/
-image: /wp-content/uploads/2015/03/4RXzcD0.jpg
+image: /assets/img/posts/why-i-moved-from-hyper-v-to-esxi-at-home/4RXzcD0.jpg
 categories: [home, esxi, virtualization]
 ---
 
@@ -32,4 +32,4 @@ I used to maintain a whole stable of machines around the house, but I have tried
 
 This is my first foray into ESXi at home, and would welcome any questions or comments.
 
-![4RXzcD0](/wp-content/uploads/2015/03/4RXzcD0.jpg)
+![4RXzcD0](/assets/img/posts/why-i-moved-from-hyper-v-to-esxi-at-home/4RXzcD0.jpg)

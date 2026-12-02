@@ -4,7 +4,7 @@ date: 2026-08-04 09:00:00 -0500
 categories: [self-hosting, homelab]
 tags: [silo, jellyfin, plex, docker, traefik, garage, s3, nvidia, media-server]
 description: "I found Silo in a Reddit thread and had it running the same night. Here's the full Docker Compose setup, including the four things that broke along the way."
-image: /wp-content/uploads/images/silo_landing.jpg
+image: /assets/img/posts/setting-up-silo-server/silo_landing.jpg
 ---
 
 I found Silo in a Reddit comment. Not even the post itself, a comment, three replies deep, in a thread about why Jellyfin gets sluggish once your library crosses some invisible threshold. Someone said "it was the superhero we deserved" and linked a [GitHub repo](https://github.com/Silo-Server/silo-server) with nine stars (almost 160 now) and no tagged releases.

@@ -2,7 +2,7 @@
 title: "Send System Email with Gmail and sSMTP"
 date: 2020-12-20
 permalink: /send-system-email-with-gmail-and-ssmtp
-image: /wp-content/uploads/2011/11/New_Logo_Gmail.svg.png
+image: /assets/img/posts/send-system-email-with-gmail-and-ssmtp/New_Logo_Gmail.svg.png
 categories: technology
 tags: [linux, ssmtp, email, system administration, gmail]
 ---

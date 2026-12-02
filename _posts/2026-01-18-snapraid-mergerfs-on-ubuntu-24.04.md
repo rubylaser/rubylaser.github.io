@@ -3,7 +3,7 @@ title: "SnapRAID + mergerfs on Ubuntu 24.04: a modern, flexible home storage sta
 date: 2026-01-18
 categories: [linux, ubuntu, snapraid, mergerfs, homelab, storage]
 tags: [snapraid, mergerfs, jbod, parity, fuse, ext4]
-image: /wp-content/uploads/images/snapraid_fileserver.webp
+image: /assets/img/posts/snapraid-mergerfs-on-ubuntu-24.04/snapraid_fileserver.webp
 ---
 
 # SnapRAID + mergerfs on Ubuntu 24.04: 
@@ -13,18 +13,18 @@ I first wrote about [SnapRAID back in 2016](/setting-up-snapraid-on-ubuntu/). At
 
 Here are some pictures of my fileserver over the years. I couldn't find any of my older versions, so here's a little sample.
 
-![Fileserver 2010](/wp-content/uploads/images/fileserver_photos/2010_fileserver.webp)
+![Fileserver 2010](/assets/img/posts/snapraid-mergerfs-on-ubuntu-24.04/2010_fileserver.webp)
 **Fileserver 2010**
 
-![Fileserver 2014](/wp-content/uploads/images/fileserver_photos/2014_fileserver.webp)
+![Fileserver 2014](/assets/img/posts/snapraid-mergerfs-on-ubuntu-24.04/2014_fileserver.webp)
 **Fileserver 2014** [Here's a link to this build](/home-hyper-v-server/)
 
-![Fileserver 2015](/wp-content/uploads/images/fileserver_photos/2015_fileserver.webp)
+![Fileserver 2015](/assets/img/posts/snapraid-mergerfs-on-ubuntu-24.04/2015_fileserver.webp)
 **Fileserver 2015** [Here's a link to this build](/why-i-moved-from-hyper-v-to-esxi-at-home/)
 
-![Fileserver 2016](/wp-content/uploads/images/fileserver_photos/2016_fileserver.webp)
-![Fileserver 2016 2](/wp-content/uploads/2016/08/5BTNT68.jpg)
-![Home Server 24 bays of storage!!!](/wp-content/uploads/2016/08/QjO0wft.jpg) 
+![Fileserver 2016](/assets/img/posts/snapraid-mergerfs-on-ubuntu-24.04/2016_fileserver.webp)
+![Fileserver 2016 2](/assets/img/shared/5BTNT68.jpg)
+![Home Server 24 bays of storage!!!](/assets/img/shared/QjO0wft.jpg) 
 **Fileserver 2016** [Here's a link to this build](/new-home-server/)
 
 [Onto my current build](/posts/home-server-update/)... A lot has changed over the years.

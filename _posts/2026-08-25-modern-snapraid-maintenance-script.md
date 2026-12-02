@@ -5,7 +5,7 @@ last_modified_at: 2026-12-01
 categories: [homelab, snapraid, storage, linux]
 tags: [snapraid, split parity, docker, monitoring, bash]
 description: "Install and configure SnapRAID Helper, a defensive SnapRAID maintenance script with mount validation, threshold-based sync protection, Docker service coordination, health-aware HTML reports, Healthchecks, and ntfy alerts."
-image: /wp-content/uploads/images/snapraid-report2.webp
+image: /assets/img/posts/modern-snapraid-maintenance-script/snapraid-report2.webp
 redirect_from:
   - /modern-snapraid-maintenance-script/
 ---

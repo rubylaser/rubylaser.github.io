@@ -2,7 +2,7 @@
 title: 'Increasing the size of mdadm RAID1 disks'
 date: '2012-02-21T08:00:00-05:00'
 permalink: /increasing-the-size-of-mdadm-raid1-disks/
-image: /wp-content/uploads/2012/02/ct06158TBPlatten_84415-ll-jg_PR.jpg
+image: /assets/img/posts/increasing-the-size-of-mdadm-raid1-disks/ct06158TBPlatten_84415-ll-jg_PR.jpg
 categories: [linux, mdadm]
 ---
 

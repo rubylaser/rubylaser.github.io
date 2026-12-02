@@ -4,7 +4,7 @@ date: 2026-03-08
 categories: [self-hosting, docker, homelab]
 tags: [renovate, forgejo, komodo, docker, automation, git]
 description: "A complete walkthrough of setting up Renovate bot with a self-hosted Forgejo instance and Komodo to automatically track and update Docker Compose image tags across a homelab."
-image: /wp-content/uploads/images/docker_updates_komodo_forgejo_renovate.webp
+image: /assets/img/posts/automated-docker-updates-renovate-komodo-forgejo/docker_updates_komodo_forgejo_renovate.webp
 ---
 
 Keeping Docker containers up to date across multiple hosts is one of those tasks that's easy to neglect. Manual tracking doesn't scale, and tools like Watchtower/Dockcheck that blindly pull `:latest` can be a recipe for unexpected breakage. A better approach is to pin every image to a specific semver tag and automate the process of opening pull requests when new versions are available. With this approach, you *know* if there are breaking changes before you upgrade.

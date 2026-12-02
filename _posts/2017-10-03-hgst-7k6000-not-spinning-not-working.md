@@ -2,7 +2,7 @@
 title: 'HGST 7K6000 Not Spinning Up (Not Working)'
 date: '2017-10-03T21:21:29-04:00'
 permalink: /hgst-7k6000-not-spinning-not-working/
-image: /wp-content/uploads/2017/10/20171003_165219.jpg
+image: /assets/img/posts/hgst-7k6000-not-spinning-not-working/20171003_165219.jpg
 categories: [linux, fileserver]
 ---
 
@@ -18,4 +18,4 @@ Now, normal electrical tape won’t do. It’s too thick and will come off in th
 
 So, I carefully cut the tape and applied it to pin 3 on the SAS disk. You can see it installed here on pin 3. It’s difficult to see since the Kapton tape is transparent and an amber color, so it’s barely visible on the gold pin. After doing that, it works like a charm. And, with the Kapton tape, I can safely remove/reseat the hard drive without the trouble of the tape coming off in the backplane.
 
-![](/wp-content/uploads/2017/10/20171003_165219-768x1024.jpg)
+![](/assets/img/posts/hgst-7k6000-not-spinning-not-working/20171003_165219-768x1024.jpg)

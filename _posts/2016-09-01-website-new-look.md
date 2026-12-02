@@ -2,7 +2,7 @@
 title: 'Website New Look'
 date: '2016-09-01T11:15:26-04:00'
 permalink: /website-new-look/
-image: /wp-content/uploads/2016/09/upgrade.png
+image: /assets/img/posts/website-new-look/upgrade.png
 categories: [web, design]
 ---
 

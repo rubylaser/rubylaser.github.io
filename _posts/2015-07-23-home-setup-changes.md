@@ -2,7 +2,7 @@
 title: 'Home Setup Changes'
 date: '2015-07-23T19:36:07-04:00'
 permalink: /home-setup-changes/
-image: /wp-content/uploads/2016/01/virtualize_it.jpg
+image: /assets/img/posts/home-setup-changes/virtualize_it.jpg
 categories: [home, snapraid, virtualization]
 ---
 
@@ -17,4 +17,4 @@ Now, I just need to downsize the PSU for the hardware left in my HAF case (I may
 
 Here’s a picture of the new setup (with the drives spun down in the 3016). Notice my UPS next to it showing the power consumption (78 watts). This number includes my cable modem (Motorola Surfboard SB6121), Celeron 847 system (IPFire firewall), and 24 port gigabit dumb switch (TRENDnet TEG-S24DG).
 
-![2Lgx68d](/wp-content/uploads/2016/01/2Lgx68d.jpg)
+![2Lgx68d](/assets/img/posts/home-setup-changes/2Lgx68d.jpg)

@@ -2,7 +2,7 @@
 title: 'New Home Server'
 date: '2016-08-31T14:35:54-04:00'
 permalink: /new-home-server/
-image: /wp-content/uploads/2016/08/4b6czZ3.jpg
+image: /assets/img/posts/new-home-server/4b6czZ3.jpg
 categories: [fileserver, home]
 ---
 
@@ -29,10 +29,10 @@ All of this is re-purposed gear or used gear. This setup works great and is a hu
 
 This server hosts my files via SnapRAID + mergerfs, and employs Docker containers for a number of things including: [Crashplan, Plex, Plexpy, Unifi, etc](/docker-how-and-why-i-use-it/).
 
-![Home Server Overview](/wp-content/uploads/2016/08/5BTNT68.jpg)
-![Home Server View from Above](/wp-content/uploads/2016/08/06YXzBB.jpg) 
-![Home Server 24 bays of storage!!!](/wp-content/uploads/2016/08/QjO0wft.jpg) 
-![Home Server Supermicro Heatsinks for e5-2670's](/wp-content/uploads/2016/08/4b6czZ3.jpg) 
-![Home Server H310s and Intel iKVM + RAM](/wp-content/uploads/2016/08/fi96C3f.jpg) 
-![Home Server EVGA Supernova G2 PSU and Intel 730 SSDs](/wp-content/uploads/2016/08/UN0lqZX.jpg) 
-![Home Server H310s Binking Lights](/wp-content/uploads/2016/08/gOSM4oa.jpg)
+![Home Server Overview](/assets/img/shared/5BTNT68.jpg)
+![Home Server View from Above](/assets/img/posts/new-home-server/06YXzBB.jpg) 
+![Home Server 24 bays of storage!!!](/assets/img/shared/QjO0wft.jpg) 
+![Home Server Supermicro Heatsinks for e5-2670's](/assets/img/posts/new-home-server/4b6czZ3.jpg) 
+![Home Server H310s and Intel iKVM + RAM](/assets/img/posts/new-home-server/fi96C3f.jpg) 
+![Home Server EVGA Supernova G2 PSU and Intel 730 SSDs](/assets/img/posts/new-home-server/UN0lqZX.jpg) 
+![Home Server H310s Binking Lights](/assets/img/posts/new-home-server/gOSM4oa.jpg)

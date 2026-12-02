@@ -13,7 +13,7 @@ tags:
   - postgresql
   - watch-history
   - self-hosted
-image: /assets/images/posts/silo-yamtrack/yamtrack-sync-complete.jpg
+image: /assets/img/posts/import-yamtrack-watch-history-into-silo/yamtrack-sync-complete.jpg
 ---
 
 I setup Silo earlier this week. I wanted to sync my watch history, but with Traktv completely crippling their API without a membership, I've been hosting Yamtrack for a while now.
@@ -331,7 +331,7 @@ Silo encrypts the credential for the profile. The plugin receives it transiently
 
 When it succeeds, the card shows **Connected**:
 
-![Yamtrack connected before its first sync](/assets/images/posts/silo-yamtrack/yamtrack-connected-before-sync.jpg)
+![Yamtrack connected before its first sync](/assets/img/posts/import-yamtrack-watch-history-into-silo/yamtrack-connected-before-sync.jpg)
 
 ## 9. Run the first sync
 
@@ -343,7 +343,7 @@ The plugin returns stable provider keys and absolute play counts.
 
 After a successful run, the card should show a nonzero **Watched imported** count while progress, favorites, watchlists, and exported records remain zero:
 
-![Yamtrack watched history successfully imported into Silo](/assets/images/posts/silo-yamtrack/yamtrack-sync-complete.jpg)
+![Yamtrack watched history successfully imported into Silo](/assets/img/posts/import-yamtrack-watch-history-into-silo/yamtrack-sync-complete.jpg)
 
 The number imported by Silo may be lower than the diagnostic's normalized total. Silo can only apply records it successfully matches to its catalog. Spot-check recent titles, older titles, several episodes, and a few heavily rewatched items before considering the migration validated.
 

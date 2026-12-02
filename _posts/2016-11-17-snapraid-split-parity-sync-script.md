@@ -2,7 +2,7 @@
 title: 'SnapRAID Split Parity Sync Script'
 date: '2016-11-17T16:37:02-05:00'
 permalink: /snapraid-split-parity-sync-script/
-image: /wp-content/uploads/2016/11/split-parity.png
+image: /assets/img/posts/snapraid-split-parity-sync-script/split-parity.png
 categories: [script, snapraid]
 ---
 

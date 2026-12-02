@@ -2,7 +2,7 @@
 title: 'Script for Nightly SnapRAID Syncs and Scrubs'
 date: '2016-01-17T15:47:21-05:00'
 permalink: /updated-snapraid-sync-script/
-image: /wp-content/uploads/2016/01/Screen-Shot-2013-11-24-at-4.11.44-PM.png
+image: /assets/img/posts/updated-snapraid-sync-script/Screen-Shot-2013-11-24-at-4.11.44-PM.png
 categories: [script, snapraid]
 ---
 
