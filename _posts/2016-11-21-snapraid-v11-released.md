@@ -2,7 +2,9 @@
 title: 'SnapRAID v11 Released'
 date: '2016-11-21T20:17:31-05:00'
 permalink: /snapraid-v11-released/
-image: /assets/img/posts/snapraid-v11-released/snapraidv11.jpg
+image:
+  path: /assets/img/posts/snapraid-v11-released/cover.webp
+  alt: "Terminal showing snapraid --version reporting v11.0"
 categories: [raid]
 ---
 
