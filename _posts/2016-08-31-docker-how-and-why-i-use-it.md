@@ -2,7 +2,9 @@
 title: 'Docker – How and why I use it'
 date: '2016-08-31T14:49:14-04:00'
 permalink: /docker-how-and-why-i-use-it/
-image: /assets/img/posts/docker-how-and-why-i-use-it/docker-part-duex-copy.jpg
+image:
+  path: /assets/img/posts/docker-how-and-why-i-use-it/cover.webp
+  alt: "Komodo stack list showing Docker compose stacks running on fileserver and other hosts"
 categories: [docker]
 tags: [popular]
 ---
