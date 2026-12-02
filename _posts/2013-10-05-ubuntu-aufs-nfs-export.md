@@ -7,6 +7,9 @@ image: /wp-content/uploads/2013/10/11378005-export-cars-from-usa.jpg
 categories: [aufs, fileserver, linux, nfs, snapraid, ubuntu]
 ---
 
+> **This post is from 2013.** I no longer use AUFS to pool disks; mergerfs replaced it. For a current build, see [SnapRAID + mergerfs on Ubuntu 24.04](/posts/snapraid-mergerfs-on-ubuntu-24.04/).
+{: .prompt-warning }
+
 I’ve had many people ask in the comments on my original thread how to get NFS exports working with their stock kernel. The default Ubuntu kernel does not have the option for NFS exports on AUFS filesystems enabled. Rather than walk you through the process of compiling your own custom kernel, I decided to compile the current kernel and headers on my 64 bit system. If you use the 64 bit Ubuntu 12.04 server, you should be able to grab this package, untar, install, reboot, and have NFS support.
 
 ```bash

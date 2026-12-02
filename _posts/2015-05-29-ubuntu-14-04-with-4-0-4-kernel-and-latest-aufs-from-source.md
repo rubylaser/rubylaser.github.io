@@ -7,6 +7,9 @@ image: /wp-content/uploads/2016/01/404_kernel.jpg
 categories: [aufs, pooling, compile]
 ---
 
+> **This post is from 2015.** I no longer use AUFS to pool disks; mergerfs replaced it. For a current build, see [SnapRAID + mergerfs on Ubuntu 24.04](/posts/snapraid-mergerfs-on-ubuntu-24.04/).
+{: .prompt-warning }
+
 After some Googling, this looks like a common issue with most kernels shipping with distros. Here are a few links to look at.
 
 <https://forums.sonarr.tv/t/native-mono-crashes/4985/32>  

@@ -7,6 +7,9 @@ image: /wp-content/uploads/2024/03/DALL·E-2024-03-22-10.12.21-An-artistic-repre
 categories: [automation, fileserver, linux, mergerfs, snapraid, ubuntu]
 ---
 
+> **See also:** [SnapRAID + mergerfs on Ubuntu 24.04](/posts/snapraid-mergerfs-on-ubuntu-24.04/) for the current manual walkthrough of the storage setup.
+{: .prompt-info }
+
 ## Introduction
 
 In the realm of IT automation, Ansible stands out as a powerful and user-friendly tool. It simplifies complex configuration tasks, manages server deployments, and orchestrates multi-tier application environments with ease. Ansible’s agentless nature, where no software needs to be installed on the managed nodes, makes it a preferred choice for system administrators and DevOps professionals.

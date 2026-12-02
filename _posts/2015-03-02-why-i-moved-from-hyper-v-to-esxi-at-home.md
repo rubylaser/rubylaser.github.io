@@ -7,6 +7,9 @@ image: /wp-content/uploads/2015/03/4RXzcD0.jpg
 categories: [home, esxi, virtualization]
 ---
 
+> **This post is from 2015** and describes an earlier version of my setup. My current hardware and software are in [Evolving My Home Server](/posts/home-server-update/).
+{: .prompt-info }
+
 **Build’s Name:** Totoro  
 **Operating System/ Storage Platform:** ESXi  
 **CPU:** Core i5-4590  

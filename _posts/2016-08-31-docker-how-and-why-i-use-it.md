@@ -1,5 +1,5 @@
 ---
-title: 'Docker &#8211; How and why I use it'
+title: 'Docker – How and why I use it'
 date: '2016-08-31T14:49:14-04:00'
 layout: post
 permalink: /docker-how-and-why-i-use-it/
@@ -7,6 +7,9 @@ image: /wp-content/uploads/2016/08/docker-part-duex-copy.jpg
 categories: [docker]
 tags: [popular]
 ---
+
+> **This post is from 2016.** For how I run Docker today, see [Automated Docker Container Updates with Renovate, Forgejo, and Komodo](/posts/automated-docker-updates-renovate-komodo-forgejo/) and [From Nginx Proxy Manager to Traefik + CrowdSec](/posts/traefik-crowdsec/).
+{: .prompt-info }
 
 ## Docker
 Docker is a fantastic way to run applications in containers separate from your host OS. But, you may ask why bother doing this or why not use VMs instead?
