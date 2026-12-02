@@ -19,3 +19,29 @@ package-lock.json
 
 # Misc
 assets/js/dist
+
+# OS metadata (macOS Finder, Windows Explorer)
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+*.swp
+*.swo
+*~
+
+# Jekyll / Sass build artifacts
+.jekyll-metadata
+.sass-cache
+
+# Local environment and secrets
+.env
+.env.*
