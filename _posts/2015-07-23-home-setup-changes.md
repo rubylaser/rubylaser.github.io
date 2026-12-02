@@ -7,6 +7,9 @@ image: /wp-content/uploads/2016/01/virtualize_it.jpg
 categories: [home, snapraid, virtualization]
 ---
 
+> **This post is from 2015** and describes an earlier version of my setup. My current hardware and software are in [Evolving My Home Server](/posts/home-server-update/).
+{: .prompt-info }
+
 I have have tried all of the popular hypervisors at home (other than Xen) and arrived back at Proxmox which I have used for years. The combination of KVM + LXC, a modern kernel, the inclusion of ZFS support in the hypervisor, a simple, lightweight web based GUI, and dead simple backup (free), sealed the deal.
 
 I have added a Rackable Systems SE3016 to expand the storage available to my SnapRAID VM. I will probably add another SE3016 down the road as I still have a bunch of 2TB Western Digital RE drives that I could use in my SnapRAID array. I have also broken my firewall back out into a separate physical box. It was just too much of a pain to have all of this on one hypervisor. If I had to reboot the host, my internet connection would go down (not desirable).

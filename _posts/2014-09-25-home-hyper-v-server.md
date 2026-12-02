@@ -7,6 +7,9 @@ image: /wp-content/uploads/2014/09/rQ9u2dF.jpg
 categories: [home, hyper-v, server, virtualization]
 ---
 
+> **This post is from 2014** and describes an earlier version of my setup. My current hardware and software are in [Evolving My Home Server](/posts/home-server-update/).
+{: .prompt-info }
+
 I have always used Proxmox or ESXi for virtualization, but this time I wanted to give Server 2012 R2 + Hyper-V a spin. I also wanted to virtualize my IPFire firewall, a Domain Controller, and eventually, my fileserver. I have also eliminated the need for one of my HTPC’s, because I’m able to use the Hyper-V host as a Plex Home Theater host. Here is a list of the hardware. I transplanted these parts into an old Antec case and used an older Antec PSU I had as well.
 
 - \[CPU\] Intel i5-4590

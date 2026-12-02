@@ -1,7 +1,7 @@
 ---
 title: "Drive-Temp Fan Control on a Supermicro H12 with a Passed-Through HBA"
 date: 2026-08-13 11:00:00 -0400
-categories: [Homelab, Hardware]
+categories: [homelab, hardware]
 tags: [supermicro, ipmi, fan-control, proxmox, hba, jbod, bash, homelab]
 image: /assets/images/posts/supermicro-fans/supermicro_fans.webp
 ---

@@ -9,7 +9,7 @@ image: /wp-content/uploads/images/snapraid_fileserver.webp
 # SnapRAID + mergerfs on Ubuntu 24.04: 
 **A modern, flexible home storage stack**
 
-I first wrote about [SnapRAID back in 2016](https://zackreed.me/setting-up-snapraid-on-ubuntu/). At the time, the goal was simple: figure out a way to pool a bunch of mismatched disks at home, protect them with parity, and avoid the rigidity and lock-in of traditional RAID. That original setup worked well enough that I’ve been running some variation of it ever since.
+I first wrote about [SnapRAID back in 2016](/setting-up-snapraid-on-ubuntu/). At the time, the goal was simple: figure out a way to pool a bunch of mismatched disks at home, protect them with parity, and avoid the rigidity and lock-in of traditional RAID. That original setup worked well enough that I’ve been running some variation of it ever since.
 
 Here are some pictures of my fileserver over the years. I couldn't find any of my older versions, so here's a little sample.
 
@@ -17,17 +17,17 @@ Here are some pictures of my fileserver over the years. I couldn't find any of m
 **Fileserver 2010**
 
 ![Fileserver 2014](/wp-content/uploads/images/fileserver_photos/2014_fileserver.webp)
-**Fileserver 2014** [Here's a link to this build](https://zackreed.me/home-hyper-v-server/)
+**Fileserver 2014** [Here's a link to this build](/home-hyper-v-server/)
 
 ![Fileserver 2015](/wp-content/uploads/images/fileserver_photos/2015_fileserver.webp)
-**Fileserver 2015** [Here's a link to this build](https://zackreed.me/why-i-moved-from-hyper-v-to-esxi-at-home/)
+**Fileserver 2015** [Here's a link to this build](/why-i-moved-from-hyper-v-to-esxi-at-home/)
 
 ![Fileserver 2016](/wp-content/uploads/images/fileserver_photos/2016_fileserver.webp)
 ![Fileserver 2016 2](/wp-content/uploads/2016/08/5BTNT68.jpg)
 ![Home Server 24 bays of storage!!!](/wp-content/uploads/2016/08/QjO0wft.jpg) 
-**Fileserver 2016** [Here's a link to this build](https://zackreed.me/new-home-server/)
+**Fileserver 2016** [Here's a link to this build](/new-home-server/)
 
-[Onto my current build](https://zackreed.me/posts/home-server-update/)... A lot has changed over the years.
+[Onto my current build](/posts/home-server-update/)... A lot has changed over the years.
 
 Linux has moved on. Filesystems have matured. mergerfs has evolved significantly. SnapRAID itself has continued to improve. My own expectations around safety, automation, and "don’t wake me up at 2am because your video won't play" have also changed.
 
@@ -414,9 +414,9 @@ If `/storage` didn’t mount, that’s something you want to notice immediately.
 
 ## Step 8: install SnapRAID (v15.2 as of now)
 
-SnapRAID’s current release is 15.2. **Note: [Check out my post on the new 14.x+ version of SnapRAId and new Controller daemon](https://zackreed.me/posts/snapraid-14.0-and-new-daemon/)**
+SnapRAID’s current release is 15.2. **Note: [Check out my post on the new 14.x+ version of SnapRAID and new Controller daemon](/posts/snapraid-14.0-and-new-daemon/)**
 
-You can build from source ([which is what my older guide shows](https://zackreed.me/setting-up-snapraid-on-ubuntu/)). I’ll keep that approach because it’s consistent and keeps you current.
+You can build from source ([which is what my older guide shows](/setting-up-snapraid-on-ubuntu/)). I’ll keep that approach because it’s consistent and keeps you current.
 
 ```bash
 cd /tmp
@@ -533,7 +533,7 @@ Examples of unsafe scenarios:
 - Active writes during sync
 - A degraded or partially mounted pool
 
-Here's the good news! It's not actually super scary. This post is just really long, so I have [another post that covers a safe script that covers all of these scenarios for you](https://zackreed.me/posts/modern-snapraid-maintenance-script/). 
+Here's the good news! It's not actually super scary. This post is just really long, so I have [another post that covers a safe script that covers all of these scenarios for you](/posts/modern-snapraid-maintenance-script/). 
 
 ## Step 12: Common Questions: the "how do I add a new disk later?" workflow
 This is the part that makes SnapRAID + mergerfs feel magical.

@@ -1,11 +1,14 @@
 ---
-title: 'Mergerfs &#8211; another good option to pool your SnapRAID disks'
+title: 'Mergerfs – another good option to pool your SnapRAID disks'
 date: '2016-08-31T08:41:01-04:00'
 layout: post
 permalink: /mergerfs-another-good-option-to-pool-your-snapraid-disks/
 image: /wp-content/uploads/2016/01/merger-ahead-small.jpg
-categories: [polling, snapraid, union]
+categories: [pooling, snapraid, union]
 ---
+
+> **This post is from 2016.** The mergerfs options here have changed since 2016. For a current build, see [SnapRAID + mergerfs on Ubuntu 24.04](/posts/snapraid-mergerfs-on-ubuntu-24.04/).
+{: .prompt-warning }
 
 I’m always on the hunt for better options to pool my [SnapRAID array at home](/setting-up-snapraid-on-ubuntu/). I have found a new, great companion in MergerFS. Mergerfs is another disk pooling solution (union filesystem). [Here’s what the author says about it](https://github.com/trapexit/mergerfs).
 

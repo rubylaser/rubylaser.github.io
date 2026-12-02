@@ -499,7 +499,7 @@ The apps, mostly. That's the whole thing. Jellyfin's server is cool and I love o
 
 Beyond that, I want to see it stay boring in the right places. Postgres and Redis as dependencies is a real commitment for a self-hosted project, and it's the reason it's fast, but it also means backups and upgrades need to keep being straightforward. So far they are.
 
-I'd also like a tagged release. Running `:latest` against a project with no versioning is a choice I'm making with full awareness that it's a bad one. And, I'd love to be able to move this over into my [Komodo/Forgejo setup](https://zackreed.me/posts/automated-docker-updates-renovate-komodo-forgejo/).
+I'd also like a tagged release. Running `:latest` against a project with no versioning is a choice I'm making with full awareness that it's a bad one. And, I'd love to be able to move this over into my [Komodo/Forgejo setup](/posts/automated-docker-updates-renovate-komodo-forgejo/).
 
 For now: Plex still serves the family, Jellyfin is still there, and Silo is the one I'm excited to checkout. That's a stronger endorsement than I expected to be writing about something I found in a Reddit comment a couple of days ago.
 

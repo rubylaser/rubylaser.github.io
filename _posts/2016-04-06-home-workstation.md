@@ -7,6 +7,9 @@ image: /wp-content/uploads/2016/08/bmDCFk9.jpg
 categories: [home, workstation]
 ---
 
+> **This post is from 2016** and describes an earlier version of my setup. My current hardware and software are in [Evolving My Home Server](/posts/home-server-update/).
+{: .prompt-info }
+
 ## Workstation Upgrades
 
 I just updated my home workstation to something much more powerful than what I had in the past. With 8-core hyperthreaded Xeon e5-2760’s going for $60, I decided it was time to upgrade. The following is the build components. All of these parts were either re-used from other systems I had or purchased used from eBay at a HUGE discount.
@@ -27,7 +30,7 @@ This makes for a very quiet, very powerful workstation. The only other things I 
 
 I’m also able to use the 750TI to play emulators with my kids and lightweight Steam gaming (No high-end titles).
 
- ![](https://zackreed.me/wp-content/uploads/2016/08/bmDCFk9-1024x683.jpg)](https://zackreed.me/home-workstation/bmdcfk9/)
- [![](https://zackreed.me/wp-content/uploads/2016/08/cEdHVgG-1024x683.jpg)](https://zackreed.me/home-workstation/cedhvgg/)
- [![](https://zackreed.me/wp-content/uploads/2016/08/POJ28lw-1024x683.jpg)](https://zackreed.me/home-workstation/poj28lw/)
- [![](https://zackreed.me/wp-content/uploads/2016/08/6ST45AY-1024x769.jpg)](https://zackreed.me/home-workstation/6st45ay/)
+ ![Home workstation](/wp-content/uploads/2016/08/bmDCFk9-1024x683.jpg)
+ ![Home workstation](/wp-content/uploads/2016/08/cEdHVgG-1024x683.jpg)
+ ![Home workstation](/wp-content/uploads/2016/08/POJ28lw-1024x683.jpg)
+ ![Home workstation](/wp-content/uploads/2016/08/6ST45AY-1024x769.jpg)

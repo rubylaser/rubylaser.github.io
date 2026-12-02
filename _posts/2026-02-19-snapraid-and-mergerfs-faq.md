@@ -7,7 +7,7 @@ description: "Answers to the most common questions I receive about setting up Sn
 image: /wp-content/uploads/images/faq_cover.webp
 ---
 
-Since publishing my [SnapRAID and mergerfs guide](https://zackreed.me/posts/snapraid-mergerfs-on-ubuntu-24.04/), I've had some great conversations with readers who are new to Linux and working through their first media server setup. These are the questions that come up most often, and I wanted to compile them into one place to help others who might be wondering the same things.
+Since publishing my [SnapRAID and mergerfs guide](/posts/snapraid-mergerfs-on-ubuntu-24.04/), I've had some great conversations with readers who are new to Linux and working through their first media server setup. These are the questions that come up most often, and I wanted to compile them into one place to help others who might be wondering the same things.
 
 ## Table of Contents
 - [Should my parity drive be part of the mergerfs pool?](#should-my-parity-drive-be-part-of-the-mergerfs-pool)
@@ -29,7 +29,7 @@ SnapRAID works fundamentally differently. Your parity drives are **dedicated par
 - **Data drives** (`/mnt/disk1`, `/mnt/disk2`, etc.) contain your actual files and are merged into your storage pool via mergerfs
 - **Parity drives** (`/mnt/parity1`, `/mnt/parity2`) contain only parity data and are **never** mounted as part of your storage pool
 
-If you include your parity drive in your mergerfs pool, files would be written to it as regular data, and you'd lose all parity protection. For a more detailed explanation, check out the [Understanding SnapRAID's Parity Model](https://zackreed.me/posts/snapraid-mergerfs-on-ubuntu-24.04/#understanding-snapraids-parity-model) section in my main guide.
+If you include your parity drive in your mergerfs pool, files would be written to it as regular data, and you'd lose all parity protection. For a more detailed explanation, check out the [Understanding SnapRAID's Parity Model](/posts/snapraid-mergerfs-on-ubuntu-24.04/#understanding-snapraids-parity-model) section in my main guide.
 
 ## What's the best mergerfs create policy for keeping content organized?
 
@@ -219,8 +219,8 @@ The `category.create` policy you set determines which drive gets the new file. W
 
 ## Additional Resources
 
-- [SnapRAID and mergerfs on Ubuntu 24.04](https://zackreed.me/posts/snapraid-mergerfs-on-ubuntu-24.04/) - My main setup guide
-- [Modern SnapRAID Maintenance Script](https://zackreed.me/posts/modern-snapraid-maintenance-script/) - Automated SnapRAID syncing and scrubbing
+- [SnapRAID and mergerfs on Ubuntu 24.04](/posts/snapraid-mergerfs-on-ubuntu-24.04/) - My main setup guide
+- [Modern SnapRAID Maintenance Script](/posts/modern-snapraid-maintenance-script/) - Automated SnapRAID syncing and scrubbing
 - [mergerfs documentation](https://github.com/trapexit/mergerfs) - Official mergerfs docs
 
 ---

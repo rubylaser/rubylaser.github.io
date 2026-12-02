@@ -8,6 +8,9 @@ categories: technology
 tags: [linux, ssmtp, email, system administration, gmail]
 ---
 
+> **sSMTP is no longer maintained upstream,** and several distributions have dropped it. msmtp is the common replacement, and it's what my [SnapRAID maintenance script](/posts/modern-snapraid-maintenance-script/) post uses for system email.
+{: .prompt-warning }
+
 ### Introduction
 
 In this post, I'll guide you through setting up your system to send emails using Gmail and sSMTP, a simple tool for those who need to send emails from their local machine. This is particularly useful for system alerts, SnapRAID sync scripts, hard drive space usage notifications, and more.

@@ -7,6 +7,9 @@ image: /wp-content/uploads/2014/01/hard-drive-220x162.jpg
 categories: [fileserver, mediaserver, snapraid]
 ---
 
+> **This post is from 2014.** mhddfs is no longer maintained, and mergerfs replaced it in my setup years ago. For a current build, see [SnapRAID + mergerfs on Ubuntu 24.04](/posts/snapraid-mergerfs-on-ubuntu-24.04/).
+{: .prompt-warning }
+
 Some users have been experiencing issues with AUFS’s quirks in terms of moving, or deleting files. mhddfs does not have white out files and as result, works as people expect.  
 [mhddfs](https://romanrm.net/mhddfs) is FUSE based, so it’s not going to saturate a gigabit ethernet connection like AUFS can, but for home users it should be fine for a media server. The other downside compared to AUFS is that it uses significantly more system resources. All that being said, mhddfs has a lot of nice features, and *“it just works”*. Even my wimpy Celeron 847 reads from the pool over NFS about 60-65MB/s and writes to it between 30-60MB/s. Faster CPUs come close to staturating gigabit over NFS. Here is a quick writeup to set it up.
 

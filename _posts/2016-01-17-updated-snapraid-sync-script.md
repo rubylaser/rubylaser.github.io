@@ -7,7 +7,8 @@ image: /wp-content/uploads/2016/01/Screen-Shot-2013-11-24-at-4.11.44-PM.png
 categories: [script, snapraid]
 ---
 
-**UPDATE:** I have an [updated script available here](/snapraid-split-parity-sync-script/).
+> **This script is retired.** Use [SnapRAID Helper](/posts/modern-snapraid-maintenance-script/) instead. It adds mount validation, Docker service coordination, sync safety thresholds, HTML health reports, and Healthchecks and ntfy alerts, and it works with split parity because it reads your existing `snapraid.conf`. This post is kept for reference.
+{: .prompt-warning }
 
 I needed a simple, reliable way to run diffs, syncs, and scrubs on my SnapRAID array nightly without me manually having to run commands each time. This SnapRAID script does that, and will stop if there are issues, and it provides a nightly email alert of the status of the array. Let’s take a look at getting this setup.
 

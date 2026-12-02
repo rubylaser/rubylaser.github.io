@@ -7,6 +7,9 @@ image: /wp-content/uploads/2016/08/4b6czZ3.jpg
 categories: [fileserver, home]
 ---
 
+> **This post is from 2016** and describes an earlier version of my setup. My current hardware and software are in [Evolving My Home Server](/posts/home-server-update/).
+{: .prompt-info }
+
 Much like my other [recent article about my workstation upgrade](/home-workstation/), I decided to give my home server a big performance boost. This machine has went through many hardware iterations. Here are just the CPUs that I can think of: Athlon X64, Xeon X3000 series, Celeron 847, i3, and most recently, a Haswell i5-4590. I have also experimented and learned many different storage technologies due tothis journey. It began with mdadm+LVM, then onto ZFS in Solaris > Openindiana > OmniOS > Linux, and now, I’m back to using Ubuntu 22.04 with [SnapRAID + mergerfs](/setting-up-snapraid-on-ubuntu/) for my bulk media and ZFS for my boot pool and [Docker containers](/docker-how-and-why-i-use-it/). This has proven to be a very flexible solution for my home server media setup.
 
 All of this is re-purposed gear or used gear. This setup works great and is a huge performance improvement over my old setup. Adding all this CPU horsepower consequently impacted the total power draw of the system over a single CPU system with new architecture. At idle, the power draw went up about 65 watts over the i5-4590 system with 1 HBA + SAS Expander. At full load, that difference is a whole lot bigger 🙂
