@@ -1,9 +1,8 @@
 ---
 title: 'Home Workstation'
 date: '2016-04-06T14:22:23-04:00'
-layout: post
 permalink: /home-workstation/
-image: /wp-content/uploads/2016/08/bmDCFk9.jpg
+image: /assets/img/posts/home-workstation/bmDCFk9.jpg
 categories: [home, workstation]
 ---
 
@@ -30,7 +29,7 @@ This makes for a very quiet, very powerful workstation. The only other things I 
 
 I’m also able to use the 750TI to play emulators with my kids and lightweight Steam gaming (No high-end titles).
 
- ![Home workstation](/wp-content/uploads/2016/08/bmDCFk9-1024x683.jpg)
- ![Home workstation](/wp-content/uploads/2016/08/cEdHVgG-1024x683.jpg)
- ![Home workstation](/wp-content/uploads/2016/08/POJ28lw-1024x683.jpg)
- ![Home workstation](/wp-content/uploads/2016/08/6ST45AY-1024x769.jpg)
+ ![Home workstation](/assets/img/posts/home-workstation/bmDCFk9-1024x683.jpg)
+ ![Home workstation](/assets/img/posts/home-workstation/cEdHVgG-1024x683.jpg)
+ ![Home workstation](/assets/img/posts/home-workstation/POJ28lw-1024x683.jpg)
+ ![Home workstation](/assets/img/posts/home-workstation/6ST45AY-1024x769.jpg)

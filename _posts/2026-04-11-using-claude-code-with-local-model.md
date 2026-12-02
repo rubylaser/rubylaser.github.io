@@ -1,10 +1,9 @@
 ---
-layout: post
 title: "Running Claude Code with a Local Model via LM Studio"
 date: 2026-04-11
 categories: [homelab, ai, self-hosting]
 tags: [claude-code, lm-studio, gemma, local-ai, javascript]
-image: /wp-content/uploads/images/claude-code.jpg
+image: /assets/img/posts/using-claude-code-with-local-model/claude-code.jpg
 ---
 
 If you run a homelab and you've been curious about using AI coding assistants without sending your code to the cloud, this post is for you. I recently got Claude Code running against a local model through LM Studio on my MacBook Pro, and I want to walk through exactly how I set it up — including the gotchas I hit along the way.
@@ -297,7 +296,7 @@ that don't match should be hidden using CSS, not removed from the DOM. If no
 cards match, show a "No cities found" message in place of the cards. The search
 should clear and show all cards when the input is emptied.
 ```
-![Wheels](/wp-content/uploads/images/claude-code2.jpg)
+![Wheels](/assets/img/posts/using-claude-code-with-local-model/claude-code2.jpg)
 
 ### Task 4 — Fetch Live Data from Open-Meteo
 

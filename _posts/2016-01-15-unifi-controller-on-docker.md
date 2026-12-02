@@ -1,9 +1,8 @@
 ---
 title: 'Unifi Controller on Docker'
 date: '2016-01-15T00:09:01-05:00'
-layout: post
 permalink: /unifi-controller-on-docker/
-image: /wp-content/uploads/2014/09/Docker-logo-011-220x162.png
+image: /assets/img/posts/unifi-controller-on-docker/Docker-logo-011-220x162.png
 categories: [docker, unifi]
 ---
 

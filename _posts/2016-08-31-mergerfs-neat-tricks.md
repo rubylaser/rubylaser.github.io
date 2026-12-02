@@ -1,9 +1,8 @@
 ---
 title: 'MergerFS neat tricks'
 date: '2016-08-31T14:54:14-04:00'
-layout: post
 permalink: /mergerfs-neat-tricks/
-image: /wp-content/uploads/2016/08/flexible-working-spring-mergerfs.jpg
+image: /assets/img/posts/mergerfs-neat-tricks/flexible-working-spring-mergerfs.jpg
 categories: [mergerfs, union]
 ---
 

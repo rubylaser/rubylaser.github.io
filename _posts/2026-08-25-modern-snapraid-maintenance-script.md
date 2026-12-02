@@ -1,12 +1,11 @@
 ---
-layout: post
 title: "A Modern, Updated SnapRAID Maintenance Script"
 date: 2026-08-25
 last_modified_at: 2026-12-01
 categories: [homelab, snapraid, storage, linux]
 tags: [snapraid, split parity, docker, monitoring, bash]
 description: "Install and configure SnapRAID Helper, a defensive SnapRAID maintenance script with mount validation, threshold-based sync protection, Docker service coordination, health-aware HTML reports, Healthchecks, and ntfy alerts."
-image: /wp-content/uploads/images/snapraid-report2.webp
+image: /assets/img/posts/modern-snapraid-maintenance-script/snapraid-report2.webp
 redirect_from:
   - /modern-snapraid-maintenance-script/
 ---
@@ -15,7 +14,7 @@ For the last several years, I have used a Bash script to automate routine mainte
 
 The original script worked well, but it grew organically. New checks were added as I encountered edge cases, reporting became more complicated, and assumptions that were reasonable for one array became brittle when multiple SnapRAID configurations or shared Docker services were involved.
 
-I previously released my [SnapRAID Split Parity Sync Script](/snapraid-split-parity-sync-script/). Like anything in a homelab, I've continued to tinker with and extend it. This post covers the current version: **SnapRAID Helper 2.2.1**.
+I previously released my [SnapRAID Split Parity Sync Script](/snapraid-split-parity-sync-script/). Like anything in a homelab, I've continued to tinker with and extend it. This post covers the current version: **SnapRAID Helper 2.2.2**.
 
 The goal is not to hide SnapRAID behind a complicated management layer. The goal is to make scheduled maintenance:
 
@@ -37,9 +36,17 @@ If you're using my older Split Parity script, this replaces it. The settings tha
 > **SnapRAID 14 and snapraid-daemon:** Andrea, the author of SnapRAID, released version 14.0 along with snapraid-daemon. It is a simple solution for users with only one SnapRAID array. You can read my [post about SnapRAID 14.0 and the new daemon](/posts/snapraid-14.0-and-new-daemon/).
 {: .prompt-info }
 
-## What's New in 2.2.1
+## What's New
 
-2.2.1 is a bug-fix release, and **I recommend that everyone running 2.2.0 upgrade.** Two of the fixes affect the mount-safety checks this script is built around.
+### 2.2.2
+
+2.2.2 fixes a bug in 2.2.1, and **I recommend upgrading.** If a profile had an error partway through, such as a typo or an array written in the wrong form, 2.2.1 loaded the profile only up to the error and ran with the script's defaults for everything after it. Depending on where the error was, that could mean running without mount validation. 2.2.2 test-loads every profile first. Any error stops the run, with bash's own error message, before anything is paused or synced. See [The Profile Failed to Load](#the-profile-failed-to-load).
+
+It also lists `EXPECTED_MOUNT_SOURCES` checks in natural order (disk1, disk2, … disk10).
+
+### 2.2.1
+
+2.2.1 was a bug-fix release for 2.2.0. Two of its fixes affect the mount-safety checks this script is built around.
 
 - **`REQUIRED_MOUNTS` now detects an unmounted disk.** In 2.2.0, an unmounted `/mnt/disk3` still passed validation, because the check found the filesystem *containing* the path (usually `/`) instead of checking the path itself.
 - **`EXPECTED_MOUNT_SOURCES` now works from a profile.** In 2.2.0, this setting was silently ignored whenever it was set in a profile, so source-device verification never ran.
@@ -50,9 +57,11 @@ If you're using my older Split Parity script, this replaces it. The settings tha
 - **Every profile's permissions are checked before any profile is loaded**, and ntfy credentials are no longer visible in the process list.
 - The default `EMAIL_ADDRESS` inside the script is now empty instead of a placeholder Gmail address.
 
-### Upgrading from 2.2.0
+### Upgrading
 
-**Behavior change:** each `REQUIRED_MOUNTS` entry must be a mountpoint itself. An entry such as `/mnt/disk1/data` (a folder on a mounted disk) passed before and now stops the run. In addition, `EXPECTED_MOUNT_SOURCES` values in your profile are enforced for the first time. If you copied the old example's `REPLACE-ME` placeholders, the first 2.2.1 run will stop until you fill them in.
+**From 2.2.1:** install the new script and run the preflight below. Your profile doesn't need to change. If the preflight now stops with `Profile failed to load cleanly`, fix the line it shows.
+
+**From 2.2.0:** each `REQUIRED_MOUNTS` entry must now be a mountpoint itself. An entry such as `/mnt/disk1/data` (a folder on a mounted disk) passed before and now stops the run. `EXPECTED_MOUNT_SOURCES` values in your profile are also enforced for the first time, so if you copied the old example's `REPLACE-ME` placeholders, the first run after upgrading stops until you fill them in.
 
 1. Install the new script over the old one (see [Install the Script](#install-the-script)).
 2. Run the preflight against your existing profile:
@@ -70,7 +79,7 @@ If you're using my older Split Parity script, this replaces it. The settings tha
 > **Disclaimer:** This script is provided as-is, without warranty or guarantee of any kind. It performs automated maintenance operations that can modify file timestamps, update SnapRAID parity, pause Docker containers, and act on information parsed from your system. Review the script and configuration carefully, test it manually, maintain independent backups, and confirm that all data, parity, and mergerfs mountpoints are correct before scheduling it. You assume all risk associated with its use. I am not responsible for data loss, service interruption, hardware damage, configuration errors, or other damages resulting from use or misuse of this script.
 {: .prompt-warning }
 
-- **[Download SnapRAID Helper 2.2.1](/wp-content/files/snapraid-helper-v2.2.1.sh)**
+- **[Download SnapRAID Helper 2.2.2](/wp-content/files/snapraid-helper-v2.2.2.sh)**
 - **[Download the full example profile](/wp-content/files/snapraid-helper-profile-v2.2.1.example)**
 
 ## Quick Start
@@ -101,11 +110,11 @@ command -v snapraid mutt docker
 
 ```bash
 cd /tmp
-wget https://zackreed.me/wp-content/files/snapraid-helper-v2.2.1.sh
+wget https://zackreed.me/wp-content/files/snapraid-helper-v2.2.2.sh
 wget https://zackreed.me/wp-content/files/snapraid-helper-profile-v2.2.1.example
 
 sudo install -o root -g root -m 750 \
-  snapraid-helper-v2.2.1.sh /usr/local/sbin/snapraid-helper.sh
+  snapraid-helper-v2.2.2.sh /usr/local/sbin/snapraid-helper.sh
 
 /usr/local/sbin/snapraid-helper.sh --version
 ```
@@ -113,7 +122,7 @@ sudo install -o root -g root -m 750 \
 Expected output:
 
 ```text
-snapraid-helper.sh 2.2.1
+snapraid-helper.sh 2.2.2
 ```
 
 The script must be executable. When several arrays run together, it launches a copy of itself for each one.
@@ -195,7 +204,7 @@ sudo /usr/local/sbin/snapraid-helper.sh \
 The preflight is read-only. It checks the profile, binaries, mounts, capacity and SMART settings, and runs `snapraid status`, then prints the plan:
 
 ```text
-SnapRAID Helper 2.2.1 preflight
+SnapRAID Helper 2.2.2 preflight
 Read-only: no services are paused, no sync or scrub runs, nothing is sent.
 
 Services:
@@ -900,6 +909,30 @@ ls -l /etc/snapraid-helper.d/fileserver.env
 sudo chown root:root /etc/snapraid-helper.d/fileserver.env
 sudo chmod 600 /etc/snapraid-helper.d/fileserver.env
 ```
+
+### The Profile Failed to Load
+
+```text
+ERROR: Profile failed to load cleanly: /etc/snapraid-helper.d/fileserver.env
+  /etc/snapraid-helper.d/fileserver.env: line 50: /mnt/disk1: syntax error: operand expected (error token is "/mnt/disk1")
+ERROR: Fix the profile above; nothing was run.
+```
+
+The indented line is bash's own message, with the line number. Nothing was paused or synced. The most common cause is putting `["/path"]="UUID=…"` entries in `REQUIRED_MOUNTS`. Those belong in `EXPECTED_MOUNT_SOURCES`, which has to be declared as an associative array:
+
+```bash
+# Wrong: REQUIRED_MOUNTS is a plain list of paths
+REQUIRED_MOUNTS=(
+  ["/mnt/disk1"]="UUID=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+)
+
+# Right
+declare -A EXPECTED_MOUNT_SOURCES=(
+  ["/mnt/disk1"]="UUID=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+)
+```
+
+A profile must also load silently. A stray `echo`, or a typo such as `SCRUB_PERCENT =3` (bash reads that as a command), stops the run the same way.
 
 ### Full mergerfs Branches Still Turn the Report Orange
 

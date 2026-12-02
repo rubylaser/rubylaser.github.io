@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Exploring My Strava Stats"
 date: 2025-09-15
 categories: [cycling, self-hosting]
@@ -9,7 +8,7 @@ tags:
   - self hosted
   - training
 permalink: /strava-statistics/
-image: /wp-content/uploads/images/strava_stats_overview.webp
+image: /assets/img/posts/strava-statistics/strava_stats_overview.webp
 ---
 
 # Statistics for Strava

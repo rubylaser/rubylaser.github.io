@@ -1,8 +1,7 @@
 ---
-layout: post
 title: "Customizing My Bike: Transforming the Endurace into a Light Gravel Bike"
 date: 2024-05-10
-image: /wp-content/uploads/images/cycling-upgrades/bike_on_the_trail.jpg
+image: /assets/img/posts/customizing-my-bike/bike_on_the_trail.jpg
 categories: [cycling, bike-upgrades]
 tags: [cycling, bike customization, gravel biking, personalization]
 ---
@@ -18,21 +17,21 @@ To ensure I'm prepared for any mishaps on the road, I've equipped my bike with e
 **Wheel and Tire Upgrades**
 The original aluminum wheels were replaced with 9 Velo carbon fiber wheels, which are not only lighter and stronger but also feature better hubs and an easy transition to tubeless tires. I've opted for Stan's Sealant for reliable puncture protection. After experimenting with Continental Terra Speeds last season, I've switched to Tofu Thundero tires, which are well-suited for the demands of light gravel biking.
 
-![Wheels](/wp-content/uploads/images/cycling-upgrades/build-2.jpg)
+![Wheels](/assets/img/posts/customizing-my-bike/build-2.jpg)
 
 **Lighting and Power Metering**
 To enhance visibility and safety, I've added Cygolite Hotrod rear and Lezyne Micro Drive 800XL front LED lights. For improved training metrics, the Shimano 105 cranks were swapped out for a Magene PE5 spider power meter with shorter 170mm cranks, better suited for my cycling dynamics.
 
-![Build](/wp-content/uploads/images/cycling-upgrades/crankswap.jpg)
-![Magene](/wp-content/uploads/images/cycling-upgrades/magene.jpg)
+![Build](/assets/img/posts/customizing-my-bike/crankswap.jpg)
+![Magene](/assets/img/posts/customizing-my-bike/magene.jpg)
 
 **Drivetrain and Control Enhancements**
 The chain has been upgraded to a Dura-Ace speed chain, meticulously waxed with Silca's Secret Wax for optimal performance and durability. For a more rugged setup conducive to gravel paths, I've installed Shimano's SPD PD-M520 pedals and converted my 6 bolt discs to Shimano XT RT-MT800-L 160mm Centerlock Disc Rotors. Lastly, the mount arm for my Wahoo Elemnt Roam has been replaced with a sleek Form Mount from F3 Cycling, ensuring my navigation tool is securely and conveniently positioned.
 
-![Waxing](/wp-content/uploads/images/cycling-upgrades/wax.jpg)
-![Build Complete](/wp-content/uploads/images/cycling-upgrades/build-complete.jpg)
+![Waxing](/assets/img/posts/customizing-my-bike/wax.jpg)
+![Build Complete](/assets/img/posts/customizing-my-bike/build-complete.jpg)
 
 **Conclusion**
 Transforming my Canyon Endurace into a light gravel bike has been an exciting part of my cycling journey. Each customization not only enhances the bike's performance and suitability for gravel paths but also deepens my connection to cycling. It’s a setup that supports my adventurous spirit and complements my pursuit of cycling freedom across varied terrains.
 
-![Ride On](/wp-content/uploads/images/cycling-upgrades/ride-on.jpg)
+![Ride On](/assets/img/posts/customizing-my-bike/ride-on.jpg)

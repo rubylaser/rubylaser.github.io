@@ -1,9 +1,8 @@
 ---
 title: 'SnapRAID with mhddfs'
 date: '2014-01-03T08:00:00-05:00'
-layout: post
 permalink: /snapraid-with-mhddfs/
-image: /wp-content/uploads/2014/01/hard-drive-220x162.jpg
+image: /assets/img/posts/snapraid-with-mhddfs/hard-drive-220x162.jpg
 categories: [fileserver, mediaserver, snapraid]
 ---
 
