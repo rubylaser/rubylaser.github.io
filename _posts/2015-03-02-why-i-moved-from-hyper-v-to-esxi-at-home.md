@@ -2,9 +2,7 @@
 title: 'Why I Moved from Hyper-V to ESXi at home'
 date: '2015-03-02T18:32:12-05:00'
 permalink: /why-i-moved-from-hyper-v-to-esxi-at-home/
-image:
-  path: /assets/img/posts/why-i-moved-from-hyper-v-to-esxi-at-home/cover.webp
-  alt: "A cloaked traveler pushes a loaded cart from an old barn toward a newer one across a meadow"
+image: /assets/img/posts/why-i-moved-from-hyper-v-to-esxi-at-home/4RXzcD0.jpg
 categories: [home, esxi, virtualization]
 ---
 

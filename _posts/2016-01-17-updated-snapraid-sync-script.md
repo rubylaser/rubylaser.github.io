@@ -2,9 +2,7 @@
 title: 'Script for Nightly SnapRAID Syncs and Scrubs'
 date: '2016-01-17T15:47:21-05:00'
 permalink: /updated-snapraid-sync-script/
-image:
-  path: /assets/img/posts/updated-snapraid-sync-script/cover.webp
-  alt: "A cloaked traveler with a lantern walks along a row of tall grain silos at dusk"
+image: /assets/img/posts/updated-snapraid-sync-script/Screen-Shot-2013-11-24-at-4.11.44-PM.png
 categories: [script, snapraid]
 ---
 
@@ -12,9 +10,6 @@ categories: [script, snapraid]
 {: .prompt-warning }
 
 I needed a simple, reliable way to run diffs, syncs, and scrubs on my SnapRAID array nightly without me manually having to run commands each time. This SnapRAID script does that, and will stop if there are issues, and it provides a nightly email alert of the status of the array. Let’s take a look at getting this setup.
-
-![Terminal output from the SnapRAID sync script on the fileserver showing a diff with no differences](/assets/img/posts/updated-snapraid-sync-script/Screen-Shot-2013-11-24-at-4.11.44-PM.png)
-_Sample output from the script_
 
 You will likely not want to use this as is, because your parity files are likely named differently than mine. Also, I use Mutt to send out system emails in lieu of the /usr/bin/mail like the default script uses. If you want to use Mutt, you just need to install it. I have updated my updated script again for 6.0.
 

@@ -2,9 +2,7 @@
 title: 'Setting up SnapRAID on Ubuntu to Create a Flexible Home Media Fileserver'
 date: '2016-08-31T02:05:49-04:00'
 permalink: /setting-up-snapraid-on-ubuntu/
-image:
-  path: /assets/img/posts/setting-up-snapraid-on-ubuntu/cover.webp
-  alt: "A cloaked traveler with rolled plans looks over a row of new silos under construction"
+image: /assets/img/posts/setting-up-snapraid-on-ubuntu/snapraid-e1472738450340.png
 categories: [fileserver, home, linux, snapraid, ubuntu]
 ---
 

@@ -4,9 +4,7 @@ date: 2026-02-19
 categories: [self-hosting, linux, storage]
 tags: [snapraid, mergerfs, ubuntu, linux, faq, troubleshooting]
 description: "Answers to the most common questions I receive about setting up SnapRAID and mergerfs, especially for people making the jump from Windows to Linux."
-image:
-  path: /assets/img/posts/snapraid-and-mergerfs-faq/cover.webp
-  alt: "A cloaked traveler studies a signpost where several country roads meet"
+image: /assets/img/posts/snapraid-and-mergerfs-faq/faq_cover.webp
 ---
 
 Since publishing my [SnapRAID and mergerfs guide](/posts/snapraid-mergerfs-on-ubuntu-24.04/), I've had some great conversations with readers who are new to Linux and working through their first media server setup. These are the questions that come up most often, and I wanted to compile them into one place to help others who might be wondering the same things.

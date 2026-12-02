@@ -1,9 +1,7 @@
 ---
 title: "Dialing in My Tiling: My Full Aerospace + Sketchybar Setup on macOS"
 date: 2025-07-02
-image:
-  path: /assets/img/posts/aerospace_and_sketchybar_setup_on_macos/cover.webp
-  alt: "A cloaked traveler lays out neat stone tiles on a hilltop beside an open laptop"
+image: /assets/img/posts/aerospace_and_sketchybar_setup_on_macos/dotfiles-header-image.webp
 categories: [dotfiles, macos, tiling, productivity]
 tags: [aerospace, sketchybar, ghostty, dotfiles, zsh, tiling window manager, macbook]
 description: A deep dive into how I’ve configured Aerospace and Sketchybar for a seamless tiling window manager experience on macOS, plus how I commit my dotfiles to GitHub.
@@ -12,9 +10,6 @@ description: A deep dive into how I’ve configured Aerospace and Sketchybar for
 # Making My MacBook More Keyboard Driven
 
 After years of tweaking and testing, I’ve finally landed on a tiling window manager setup for macOS that doesn’t fight the operating system — it *feels native*. This post is a walkthrough of my current setup using **[Aerospace](https://github.com/sdushantha/aerospace)** and **[Sketchybar](https://felixkratz.github.io/SketchyBar/)**, plus how I manage it all in Git with a clean, reproducible dotfiles repo.
-
-![macOS desktop with tiled windows managed by AeroSpace and a custom SketchyBar menu bar](/assets/img/posts/aerospace_and_sketchybar_setup_on_macos/dotfiles-header-image.webp)
-_The finished setup: AeroSpace tiling with SketchyBar across the top_
 
 ### Why Aerospace?
 

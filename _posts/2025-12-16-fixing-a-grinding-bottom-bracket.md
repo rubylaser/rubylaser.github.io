@@ -3,9 +3,7 @@ title: "From Token Ninja to BB Infinite: Finally Solving My Press Fit Bottom Bra
 date: 2025-12-16
 categories: [cycling, bike-upgrades, gravel-riding]
 tags: [Canyon Endurace, Bottom Bracket, Repairs]
-image:
-  path: /assets/img/posts/fixing-a-grinding-bottom-bracket/cover.webp
-  alt: "A cloaked traveler kneels to work on the crank of a gravel bike at sunset"
+image: /assets/img/posts/fixing-a-grinding-bottom-bracket/bb_infinite_installed.webp
 ---
 
 Gravel and water are relentless. They don’t care how well sealed your components are or how carefully you wash your bike. Eventually, they find a way in.

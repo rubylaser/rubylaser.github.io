@@ -1,9 +1,7 @@
 ---
 title: "Customizing My Bike: Transforming the Endurace into a Light Gravel Bike"
 date: 2024-05-10
-image:
-  path: /assets/img/posts/customizing-my-bike/cover.webp
-  alt: "A cloaked traveler works on a gravel bike in a repair stand beside a country road"
+image: /assets/img/posts/customizing-my-bike/bike_on_the_trail.jpg
 categories: [cycling, bike-upgrades]
 tags: [cycling, bike customization, gravel biking, personalization]
 ---
@@ -37,6 +35,3 @@ The chain has been upgraded to a Dura-Ace speed chain, meticulously waxed with S
 Transforming my Canyon Endurace into a light gravel bike has been an exciting part of my cycling journey. Each customization not only enhances the bike's performance and suitability for gravel paths but also deepens my connection to cycling. It’s a setup that supports my adventurous spirit and complements my pursuit of cycling freedom across varied terrains.
 
 ![Ride On](/assets/img/posts/customizing-my-bike/ride-on.jpg)
-
-![Gravel bike leaning against a wooden fence beside a wooded trail](/assets/img/posts/customizing-my-bike/bike_on_the_trail.jpg)
-_The finished build, out on the trail_

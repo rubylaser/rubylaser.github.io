@@ -5,9 +5,7 @@ last_modified_at: 2026-12-01
 categories: [homelab, snapraid, storage, linux]
 tags: [snapraid, split parity, docker, monitoring, bash]
 description: "Install and configure SnapRAID Helper, a defensive SnapRAID maintenance script with mount validation, threshold-based sync protection, Docker service coordination, health-aware HTML reports, Healthchecks, and ntfy alerts."
-image:
-  path: /assets/img/posts/modern-snapraid-maintenance-script/cover.webp
-  alt: "A cloaked traveler with a lantern walks past a row of lit stone silos at dusk"
+image: /assets/img/posts/modern-snapraid-maintenance-script/snapraid-report2.webp
 redirect_from:
   - /modern-snapraid-maintenance-script/
 ---
@@ -490,9 +488,6 @@ Overall health: ATTENTION
 ```
 
 That combination means the automation worked, but something needs a look. It shouldn't be reported as a failure, and it also shouldn't be hidden behind a green "completed" message.
-
-![SnapRAID Health Report email showing Execution SUCCESS, parity current, 14 drives and a 38°C max temperature](/assets/img/posts/modern-snapraid-maintenance-script/snapraid-report2.webp)
-_A healthy report from my fileserver_
 
 ### Healthy
 

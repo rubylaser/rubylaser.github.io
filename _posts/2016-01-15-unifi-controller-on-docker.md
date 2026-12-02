@@ -2,9 +2,7 @@
 title: 'Unifi Controller on Docker'
 date: '2016-01-15T00:09:01-05:00'
 permalink: /unifi-controller-on-docker/
-image:
-  path: /assets/img/posts/unifi-controller-on-docker/cover.webp
-  alt: "A cloaked traveler looks up at a radio tower on a hill with wires running to the houses below"
+image: /assets/img/posts/unifi-controller-on-docker/Docker-logo-011-220x162.png
 categories: [docker, unifi]
 ---
 
