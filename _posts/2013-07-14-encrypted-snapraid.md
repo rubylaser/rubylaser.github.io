@@ -1,7 +1,6 @@
 ---
 title: 'Encrypted SnapRAID'
 date: '2013-07-14T23:19:25-04:00'
-layout: post
 permalink: /encrypted-snapraid/
 image: /wp-content/uploads/2013/07/encrypted_snapraid.jpg
 categories: [mediaserver, raid, snapraid, ubuntu]

@@ -1,7 +1,6 @@
 ---
 title: 'Ubuntu 14.04 with 4.0.4 kernel and latest AUFS from source'
 date: '2015-05-29T19:22:09-04:00'
-layout: post
 permalink: /ubuntu-14-04-with-4-0-4-kernel-and-latest-aufs-from-source/
 image: /wp-content/uploads/2016/01/404_kernel.jpg
 categories: [aufs, pooling, compile]

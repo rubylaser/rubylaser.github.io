@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Wireguard fails to work on one host"
 date: 2026-06-04
 categories: [homelab, vpn]

@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "The Evolution of My Website: From Rails to Jekyll"
 date: 2024-05-08
 image: /wp-content/uploads/images/website_transition.png

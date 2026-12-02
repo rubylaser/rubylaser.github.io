@@ -1,7 +1,6 @@
 ---
 title: 'Docker – How and why I use it'
 date: '2016-08-31T14:49:14-04:00'
-layout: post
 permalink: /docker-how-and-why-i-use-it/
 image: /wp-content/uploads/2016/08/docker-part-duex-copy.jpg
 categories: [docker]

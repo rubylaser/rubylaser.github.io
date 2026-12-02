@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Automated Docker Container Updates with Renovate, Forgejo, and Komodo"
 date: 2026-03-08
 categories: [self-hosting, docker, homelab]

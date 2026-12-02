@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Dialing in My Tiling: My Full Aerospace + Sketchybar Setup on macOS"
 date: 2025-07-02
 image: /wp-content/uploads/images/macos-dotfiles/dotfiles-header-image.webp

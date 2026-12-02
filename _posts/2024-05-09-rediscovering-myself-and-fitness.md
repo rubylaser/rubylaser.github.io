@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Rediscovering Cycling: A Journey of Fitness, Freedom, and Healing"
 date: 2024-05-09
 image: /wp-content/uploads/images/cycling-intro/cover.jpg

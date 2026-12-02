@@ -1,7 +1,6 @@
 ---
 title: 'Home Setup Changes'
 date: '2015-07-23T19:36:07-04:00'
-layout: post
 permalink: /home-setup-changes/
 image: /wp-content/uploads/2016/01/virtualize_it.jpg
 categories: [home, snapraid, virtualization]

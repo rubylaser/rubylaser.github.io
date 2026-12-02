@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "From Nginx Proxy Manager to Traefik + CrowdSec (A Hardened, VPN-First Setup)"
 date: 2026-01-11
 categories: [homelab, docker, networking]

@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Installing NUT on Ubuntu"
 date: "2013-06-22T07:00:00-04:00"
 permalink: /installing-nut-on-ubuntu/

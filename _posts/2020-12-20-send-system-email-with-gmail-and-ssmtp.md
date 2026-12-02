@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Send System Email with Gmail and sSMTP"
 date: 2020-12-20
 permalink: /send-system-email-with-gmail-and-ssmtp

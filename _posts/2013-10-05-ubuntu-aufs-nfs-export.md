@@ -1,7 +1,6 @@
 ---
 title: 'Ubuntu AUFS NFS Export'
 date: '2013-10-05T11:33:28-04:00'
-layout: post
 permalink: /ubuntu-aufs-nfs-export/
 image: /wp-content/uploads/2013/10/11378005-export-cars-from-usa.jpg
 categories: [aufs, fileserver, linux, nfs, snapraid, ubuntu]

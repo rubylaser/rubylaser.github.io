@@ -1,9 +1,7 @@
 ---
-id: 154
 title: 'Remove Duplicates in Linux'
 date: '2013-02-22T08:00:00-05:00'
-excerpt: 'I had run fdupes on our Marketing server at work and realized we had about 200GB of duplicates on a 700GB volume.  Here is how I fixed it.'
-layout: post
+description: 'I had run fdupes on our Marketing server at work and realized we had about 200GB of duplicates on a 700GB volume.  Here is how I fixed it.'
 permalink: /remove-duplicates-in-linux/
 image: /wp-content/uploads/2013/02/2348299637_a6b93cedfc.jpg
 categories:

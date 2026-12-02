@@ -1,10 +1,8 @@
 ---
-layout: post
 title: "Importing Yamtrack Watch History into Silo with a Read-Only Plugin"
 date: 2026-08-07 22:15:00 -0400
 last_modified_at: 2026-08-07 22:15:00 -0400
 description: "A complete guide to importing movies, episodes, rewatches, TMDB identities, and watch dates from Yamtrack into Silo without granting write access to Yamtrack."
-excerpt: "Connect Yamtrack to Silo through a read-only PostgreSQL role, validate the data, install the watch-sync plugin, and run a safe one-way import."
 categories:
   - self-hosting
   - media

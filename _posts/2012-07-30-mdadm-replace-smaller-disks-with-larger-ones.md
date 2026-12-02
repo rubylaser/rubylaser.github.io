@@ -1,9 +1,7 @@
 ---
-id: 149
 title: 'mdadm replace smaller disks with larger ones'
 date: '2012-07-30T07:00:00-04:00'
-excerpt: 'I was recently asked on the Ubuntuforums how to replace (3) 1TB drives in an mdadm one at a time.  Here''s a quick writeup of the process.'
-layout: post
+description: 'I was recently asked on the Ubuntuforums how to replace (3) 1TB drives in an mdadm one at a time.  Here''s a quick writeup of the process.'
 permalink: /mdadm-replace-smaller-disks-with-larger-ones/
 categories:
     - linux

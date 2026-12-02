@@ -1,7 +1,6 @@
 ---
 title: 'Spindown SAS disks'
 date: '2017-10-05T00:19:04-04:00'
-layout: post
 permalink: /spindown-sas-disks/
 image: /wp-content/uploads/2017/10/spin1.jpg
 categories: [linux, spindown]

@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "From Token Ninja to BB Infinite: Finally Solving My Press Fit Bottom Bracket"
 date: 2025-12-16
 categories: [cycling, bike-upgrades, gravel-riding]

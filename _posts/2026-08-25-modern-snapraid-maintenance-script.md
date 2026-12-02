@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "A Modern, Updated SnapRAID Maintenance Script"
 date: 2026-08-25
 last_modified_at: 2026-12-01

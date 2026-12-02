@@ -1,8 +1,6 @@
 ---
 title: 'HGST 7K6000 Not Spinning Up (Not Working)'
 date: '2017-10-03T21:21:29-04:00'
-author: Zack
-layout: post
 permalink: /hgst-7k6000-not-spinning-not-working/
 image: /wp-content/uploads/2017/10/20171003_165219.jpg
 categories: [linux, fileserver]

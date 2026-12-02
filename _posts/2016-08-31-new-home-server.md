@@ -1,7 +1,6 @@
 ---
 title: 'New Home Server'
 date: '2016-08-31T14:35:54-04:00'
-layout: post
 permalink: /new-home-server/
 image: /wp-content/uploads/2016/08/4b6czZ3.jpg
 categories: [fileserver, home]

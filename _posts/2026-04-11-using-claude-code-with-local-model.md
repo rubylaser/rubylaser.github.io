@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Running Claude Code with a Local Model via LM Studio"
 date: 2026-04-11
 categories: [homelab, ai, self-hosting]

@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Evolving My Home Server: A Journey Through Hardware and Software"
 date: 2024-05-08
 image: /wp-content/uploads/images/rack-front-2024.jpg

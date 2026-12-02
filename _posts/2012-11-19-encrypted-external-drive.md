@@ -1,9 +1,7 @@
 ---
-id: 153
 title: 'Encrypted External Drive'
 date: '2012-11-19T08:00:00-05:00'
-excerpt: 'I wanted to extend my backup strategy to include rotating a couple encrypted disks offsite for another layer to backup my family videos and pictures.  Here are the steps I used to do that on Ubuntu 12.04 Server.'
-layout: post
+description: 'I wanted to extend my backup strategy to include rotating a couple encrypted disks offsite for another layer to backup my family videos and pictures.  Here are the steps I used to do that on Ubuntu 12.04 Server.'
 permalink: /encrypted-external-drive/
 image: /wp-content/uploads/2012/11/luks-logo.png
 categories: [linux, ubuntu]

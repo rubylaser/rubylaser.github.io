@@ -1,7 +1,6 @@
 ---
 title: 'Mergerfs – another good option to pool your SnapRAID disks'
 date: '2016-08-31T08:41:01-04:00'
-layout: post
 permalink: /mergerfs-another-good-option-to-pool-your-snapraid-disks/
 image: /wp-content/uploads/2016/01/merger-ahead-small.jpg
 categories: [pooling, snapraid, union]

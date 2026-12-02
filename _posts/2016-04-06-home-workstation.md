@@ -1,7 +1,6 @@
 ---
 title: 'Home Workstation'
 date: '2016-04-06T14:22:23-04:00'
-layout: post
 permalink: /home-workstation/
 image: /wp-content/uploads/2016/08/bmDCFk9.jpg
 categories: [home, workstation]
