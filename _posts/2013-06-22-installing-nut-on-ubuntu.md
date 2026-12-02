@@ -2,7 +2,9 @@
 title: "Installing NUT on Ubuntu"
 date: "2013-06-22T07:00:00-04:00"
 permalink: /installing-nut-on-ubuntu/
-image: /assets/img/posts/installing-nut-on-ubuntu/1039520-large.jpg
+image:
+  path: /assets/img/posts/installing-nut-on-ubuntu/cover.webp
+  alt: "Terminal showing upsc output for an APC Back-UPS RS 1500 with status OL"
 categories: [nut]
 tags: [ups, protection, nut, linux]
 ---
