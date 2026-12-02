@@ -1,0 +1,198 @@
+# /etc/snapraid-helper.d/fileserver.env
+#
+# SnapRAID Helper 2.2.1 — full example profile for one SnapRAID array.
+# Every setting is shown with its default or a recommended value. Most installs
+# only need the "Required" and "Mount validation" sections; delete the rest or
+# leave it as-is.
+#
+# A profile is a trusted Bash file sourced as root. Lock it down:
+#   sudo chown root:root /etc/snapraid-helper.d/fileserver.env
+#   sudo chmod 600 /etc/snapraid-helper.d/fileserver.env
+
+###############################################################################
+# Required
+###############################################################################
+
+SNAPRAID_CONF="/etc/snapraid.conf"
+
+# Leave empty to disable email for this array.
+EMAIL_ADDRESS="you@example.com"
+EMAIL_SUBJECT_PREFIX="Fileserver SnapRAID"
+
+# Docker containers that write to the array. They are paused before SnapRAID
+# runs and restored afterward. Only containers this run paused are restored.
+MANAGE_SERVICES=1
+REQUIRE_ALL_SERVICES_PAUSED=1
+SERVICES=(sabnzbd sonarr radarr lidarr)
+
+###############################################################################
+# Mount validation (strongly recommended)
+###############################################################################
+
+# Each path must be a mountpoint (not a subdirectory of one) before SnapRAID is
+# allowed to run. A missing mount stops the run and sends a CRITICAL report.
+REQUIRED_MOUNTS=(
+  /mnt/disk1
+  /mnt/disk2
+  /mnt/disk3
+  /mnt/parity1
+)
+
+# Optional, stronger: verify WHICH filesystem is mounted at each path. Values
+# may be UUID=<filesystem uuid> (the same value as in /etc/fstab), a
+# /dev/disk/by-* link, or a device path. A path listed here must also be
+# mounted, so it does not need to appear in REQUIRED_MOUNTS as well.
+# Note: in 2.2.0 this setting was silently ignored when set in a profile.
+declare -A EXPECTED_MOUNT_SOURCES=(
+  ["/mnt/disk1"]="UUID=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+  ["/mnt/disk2"]="UUID=yyyyyyyy-yyyy-yyyy-yyyy-yyyyyyyyyyyy"
+  ["/mnt/disk3"]="UUID=zzzzzzzz-zzzz-zzzz-zzzz-zzzzzzzzzzzz"
+  ["/mnt/parity1"]="UUID=pppppppp-pppp-pppp-pppp-pppppppppppp"
+)
+
+###############################################################################
+# Sync safety
+###############################################################################
+
+# Sync is blocked (exit code 2) when a diff reaches either count.
+DEL_THRESHOLD=100
+UP_THRESHOLD=500
+
+# -1 = never force a blocked sync (recommended; review and allow it yourself)
+#  N = force on the Nth consecutive blocked run (0 and 1 both force at once)
+SYNC_WARN_THRESHOLD=-1
+
+###############################################################################
+# Maintenance jobs
+###############################################################################
+
+SCRUB_PERCENT=3       # 0 disables scrub
+SCRUB_AGE=10          # only scrub blocks older than this many days
+SMART_LOG=1           # run `snapraid smart` (needs smartmontools)
+SPINDOWN_DISKS=0      # run `snapraid down` at the end
+FAIL_FAST=1           # skip risky downstream jobs after a failure
+
+###############################################################################
+# Binary paths (override only if installed elsewhere; check with command -v)
+###############################################################################
+
+SNAPRAID_BIN="/usr/local/bin/snapraid"
+MAIL_BIN="/usr/bin/mutt"
+DOCKER_BIN="/usr/bin/docker"
+
+###############################################################################
+# Logs, state, and locks
+###############################################################################
+
+LOG_DIR="/var/log/snapraid-helper"
+STATE_DIR="/var/lib/snapraid-helper"
+LOCK_DIR="/run/lock/snapraid-helper"
+LOG_RETENTION_DAYS=90  # 0 disables pruning
+
+###############################################################################
+# Email report
+###############################################################################
+
+# html (recommended) or text
+EMAIL_FORMAT="html"
+
+# summary    = dashboard only
+# changes    = dashboard plus changed paths
+# diagnostic = dashboard plus changed paths and a diagnostic excerpt
+# full       = dashboard plus the complete raw log
+EMAIL_DETAIL_LEVEL="summary"
+EMAIL_DETAIL_ON_WARNING="changes"
+EMAIL_DETAIL_ON_FAILURE="diagnostic"
+
+# Limit long changed-file lists in email. The full list stays in the log.
+DIFF_LIST_HEAD=20
+DIFF_LIST_TAIL=20
+
+###############################################################################
+# Healthchecks (or a compatible endpoint)
+###############################################################################
+
+HEALTHCHECKS_ALERTS=1
+HEALTHCHECKS_URL="https://healthchecks.example.com/ping/"
+HEALTHCHECKS_ID="replace-with-a-unique-id-for-this-array"
+HC_TIMEOUT_SECS=10
+HC_RETRIES=3
+
+# Send a non-success ping for ATTENTION-level health even when the run itself
+# succeeded (the script still exits 0).
+HEALTH_WARNINGS_FAIL_HEALTHCHECK=1
+
+###############################################################################
+# ntfy (optional)
+###############################################################################
+
+NTFY_ALERTS=0
+NTFY_URL="https://ntfy.example.com"
+NTFY_TOPIC="snapraid-fileserver"
+
+# Prefer a token. Leave all three empty for a public topic.
+NTFY_TOKEN=""
+NTFY_USERNAME=""
+NTFY_PASSWORD=""
+
+# all | problems | failures | off
+NTFY_NOTIFY_LEVEL="problems"
+NTFY_TIMEOUT_SECS=10
+NTFY_RETRIES=3
+NTFY_CLICK_URL=""
+NTFY_MARKDOWN=1
+
+# One combined message after a multi-array run. Read from the FIRST profile on
+# the command line only. Empty values fall back to the NTFY_* settings above.
+NTFY_SUMMARY_ALERTS=0
+NTFY_SUMMARY_URL="https://ntfy.example.com"
+NTFY_SUMMARY_TOPIC="snapraid-summary"
+NTFY_SUMMARY_TOKEN=""
+NTFY_SUMMARY_USERNAME=""
+NTFY_SUMMARY_PASSWORD=""
+NTFY_SUMMARY_NOTIFY_LEVEL="all"
+NTFY_SUMMARY_TIMEOUT_SECS=10
+NTFY_SUMMARY_RETRIES=3
+NTFY_SUMMARY_CLICK_URL=""
+
+###############################################################################
+# Health thresholds (affect report color and alerts, never sync decisions)
+###############################################################################
+
+# Capacity source: disk | pool | both | off. "pool" is right for most mergerfs
+# setups, where individual branches are expected to fill up.
+CAPACITY_HEALTH_SOURCE="pool"
+MERGERFS_POOL_PATH="/storage"   # must be a mountpoint when source is pool/both
+POOL_USAGE_WARN_PERCENT=85
+POOL_USAGE_CRITICAL_PERCENT=95
+
+# Per-disk rows; shown when REPORT_DISK_CAPACITY_WARNINGS=1 even if they do not
+# affect health.
+DISK_USAGE_WARN_PERCENT=85
+DISK_USAGE_CRITICAL_PERCENT=95
+REPORT_DISK_CAPACITY_WARNINGS=0
+
+DISK_TEMP_WARN_C=40
+DISK_TEMP_CRITICAL_C=50
+
+# Scrub coverage. The *_WARN_* values raise a NOTICE and the *_CRITICAL_* values
+# raise ATTENTION. Data errors found by scrub are always CRITICAL.
+SCRUB_AGE_WARN_DAYS=30
+SCRUB_AGE_CRITICAL_DAYS=60
+UNSCRUBBED_WARN_PERCENT=50
+UNSCRUBBED_CRITICAL_PERCENT=80
+
+# SMART error counters: delta (recommended) | threshold | off
+SMART_ERROR_HEALTH_MODE="delta"
+SMART_ERROR_WARN_COUNT=1         # used by threshold mode
+SMART_ERROR_DELTA_WARN_COUNT=1   # used by delta mode
+REPORT_HISTORICAL_SMART_ERRORS=1
+
+# Per-disk failure probability: failure-only (recommended) | warning | off
+# ("threshold" is accepted as another name for "warning")
+SMART_FP_HEALTH_MODE="failure-only"
+SMART_FP_WARN_PERCENT=10
+SMART_FAILED_FP_PERCENT=100
+
+# The array-wide probability rises with disk count; keep it informational.
+AGGREGATE_FP_IS_WARNING=0
