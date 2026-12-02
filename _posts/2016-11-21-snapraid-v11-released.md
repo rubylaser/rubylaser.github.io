@@ -2,7 +2,9 @@
 title: 'SnapRAID v11 Released'
 date: '2016-11-21T20:17:31-05:00'
 permalink: /snapraid-v11-released/
-image: /assets/img/posts/snapraid-v11-released/snapraidv11.jpg
+image:
+  path: /assets/img/posts/snapraid-v11-released/cover.webp
+  alt: "A cloaked traveler pulls a cloth off a new stone silo while a crowd watches at dusk"
 categories: [raid]
 ---
 

@@ -2,7 +2,9 @@
 title: 'HGST 7K6000 Not Spinning Up (Not Working)'
 date: '2017-10-03T21:21:29-04:00'
 permalink: /hgst-7k6000-not-spinning-not-working/
-image: /assets/img/posts/hgst-7k6000-not-spinning-not-working/20171003_165219.jpg
+image:
+  path: /assets/img/posts/hgst-7k6000-not-spinning-not-working/cover.webp
+  alt: "A cloaked traveler kneels to inspect a stalled waterwheel beside a stone mill at dusk"
 categories: [linux, fileserver]
 ---
 

@@ -13,7 +13,9 @@ tags:
   - postgresql
   - watch-history
   - self-hosted
-image: /assets/img/posts/import-yamtrack-watch-history-into-silo/yamtrack-sync-complete.jpg
+image:
+  path: /assets/img/posts/import-yamtrack-watch-history-into-silo/cover.webp
+  alt: "A cloaked traveler wheels a barrow of film reels up a path toward a lit silo at dusk"
 ---
 
 I setup Silo earlier this week. I wanted to sync my watch history, but with Traktv completely crippling their API without a membership, I've been hosting Yamtrack for a while now.

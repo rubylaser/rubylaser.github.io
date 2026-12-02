@@ -2,7 +2,9 @@
 title: 'SnapRAID with mhddfs'
 date: '2014-01-03T08:00:00-05:00'
 permalink: /snapraid-with-mhddfs/
-image: /assets/img/posts/snapraid-with-mhddfs/hard-drive-220x162.jpg
+image:
+  path: /assets/img/posts/snapraid-with-mhddfs/cover.webp
+  alt: "A cloaked traveler on a ladder stacks crates into one tall tower in an open field"
 categories: [fileserver, mediaserver, snapraid]
 ---
 

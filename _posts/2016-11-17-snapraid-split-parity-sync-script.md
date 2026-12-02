@@ -2,7 +2,9 @@
 title: 'SnapRAID Split Parity Sync Script'
 date: '2016-11-17T16:37:02-05:00'
 permalink: /snapraid-split-parity-sync-script/
-image: /assets/img/posts/snapraid-split-parity-sync-script/split-parity.png
+image:
+  path: /assets/img/posts/snapraid-split-parity-sync-script/cover.webp
+  alt: "A cloaked traveler with a lantern stands by a large silo feeding two smaller silos at dusk"
 categories: [script, snapraid]
 ---
 

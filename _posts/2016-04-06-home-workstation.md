@@ -2,7 +2,9 @@
 title: 'Home Workstation'
 date: '2016-04-06T14:22:23-04:00'
 permalink: /home-workstation/
-image: /assets/img/posts/home-workstation/bmDCFk9.jpg
+image:
+  path: /assets/img/posts/home-workstation/cover.webp
+  alt: "A cloaked traveler sits at a desk with two monitors and a computer tower in an open meadow"
 categories: [home, workstation]
 ---
 

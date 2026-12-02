@@ -3,7 +3,9 @@ title: "From Nginx Proxy Manager to Traefik + CrowdSec (A Hardened, VPN-First Se
 date: 2026-01-11
 categories: [homelab, docker, networking]
 tags: [traefik, crowdsec, cloudflare, wireguard, docker, reverse-proxy]
-image: /assets/img/posts/traefik-crowdsec/traefik_dashboard.webp
+image:
+  path: /assets/img/posts/traefik-crowdsec/cover.webp
+  alt: "A cloaked traveler approaches a fortified gatehouse with a lit watchtower as a storm gathers"
 ---
 # What I Was Actually Solving
 
@@ -269,6 +271,9 @@ networks:
 ```
 
 This works so well because the entire routing policy is built into the compose file and tailored for this application. The container never publishes a port. The hostname alone doesn’t grant access. If CrowdSec goes down, Traefik still routes. If Traefik goes down, nothing is exposed. That’s a good failure mode.
+
+![Traefik dashboard showing entrypoints and healthy HTTP routers, services and middlewares](/assets/img/posts/traefik-crowdsec/traefik_dashboard.webp)
+_The Traefik dashboard, reachable only over the VPN_
 
 ## What This Setup Prevents
 - Accidental service exposure

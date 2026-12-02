@@ -4,7 +4,9 @@ date: 2026-08-04 09:00:00 -0500
 categories: [self-hosting, homelab]
 tags: [silo, jellyfin, plex, docker, traefik, garage, s3, nvidia, media-server]
 description: "I found Silo in a Reddit thread and had it running the same night. Here's the full Docker Compose setup, including the four things that broke along the way."
-image: /assets/img/posts/setting-up-silo-server/silo_landing.jpg
+image:
+  path: /assets/img/posts/setting-up-silo-server/cover.webp
+  alt: "A cloaked traveler rests on a hay bale outside a glowing silo stacked with film reels"
 ---
 
 I found Silo in a Reddit comment. Not even the post itself, a comment, three replies deep, in a thread about why Jellyfin gets sluggish once your library crosses some invisible threshold. Someone said "it was the superhero we deserved" and linked a [GitHub repo](https://github.com/Silo-Server/silo-server) with nine stars (almost 160 now) and no tagged releases.
@@ -20,6 +22,9 @@ So when someone in a Reddit thread described it that way, I had to check it out.
 ## What Silo actually is
 
 Silo is a self-hosted media server: Go backend, React frontend, Postgres for durable state, Redis for coordination and caching. It does direct play, remuxing, and hardware-accelerated transcoding. AND, It's AGPL.
+
+![Silo landing page: a self-hosted media server on modern infra, with a docker compose terminal snippet](/assets/img/posts/setting-up-silo-server/silo_landing.jpg)
+_The Silo project landing page_
 
 The piece that makes it immediately usable is the compatibility layer. Silo speaks Jellyfin's API on a separate port, so Wholping and the native Jellyfin app, along withthe rest of the Jellyfin client ecosystem will talk to it. There's also an Audiobookshelf-compatible endpoint on a third port, if you're into that sort of thing (I use Bookorbit, so I don't need this part).
 
