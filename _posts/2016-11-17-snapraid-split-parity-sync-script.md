@@ -2,7 +2,9 @@
 title: 'SnapRAID Split Parity Sync Script'
 date: '2016-11-17T16:37:02-05:00'
 permalink: /snapraid-split-parity-sync-script/
-image: /assets/img/posts/snapraid-split-parity-sync-script/split-parity.png
+image:
+  path: /assets/img/posts/snapraid-split-parity-sync-script/cover.webp
+  alt: "An /etc/snapraid.conf with split parity and 2-parity files across two disks each"
 categories: [script, snapraid]
 ---
 
