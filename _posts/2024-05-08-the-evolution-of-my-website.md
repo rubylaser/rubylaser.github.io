@@ -1,9 +1,7 @@
 ---
 title: "The Evolution of My Website: From Rails to Jekyll"
 date: 2024-05-08
-image:
-  path: /assets/img/posts/the-evolution-of-my-website/cover.webp
-  alt: "A cloaked traveler carries boxes by cart from an old wooden shed to a new stone cottage"
+image: /assets/img/posts/the-evolution-of-my-website/website_transition.png
 categories: web-development
 tags: [web-development, ruby on rails, wordpress, jekyll, static sites, gitHub pages]
 ---
@@ -17,9 +15,6 @@ It’s been quite the journey for my personal website. When I started over five 
 As my career evolved, so did my interests and skills. I found myself diving deeper into web design and exploring new platforms and programming languages. This phase of exploration led me to transition my site to a WordPress blog. The switch was driven by the need for a more manageable content system, which allowed me to focus more on creating content and less on maintenance. WordPress served its purpose well, providing a flexible and user-friendly platform that supported my growing needs at the time.
 
 ### Today: Embracing Jekyll and Static Sites
-
-![Illustration of the move from Ruby on Rails to WordPress to Jekyll on GitHub](/assets/img/posts/the-evolution-of-my-website/website_transition.png)
-_Rails, then WordPress, now Jekyll_
 
 Now, in the latest chapter of my website's evolution, I have moved to a static site using Jekyll. This shift might seem like a step back in terms of complexity compared to dynamic systems like WordPress, but it represents a strategic choice reflecting the latest trends in web development.
 

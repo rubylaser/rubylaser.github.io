@@ -2,9 +2,7 @@
 title: "Send System Email with Gmail and sSMTP"
 date: 2020-12-20
 permalink: /send-system-email-with-gmail-and-ssmtp
-image:
-  path: /assets/img/posts/send-system-email-with-gmail-and-ssmtp/cover.webp
-  alt: "A cloaked traveler releases carrier pigeons from a cottage toward a distant town"
+image: /assets/img/posts/send-system-email-with-gmail-and-ssmtp/New_Logo_Gmail.svg.png
 categories: technology
 tags: [linux, ssmtp, email, system administration, gmail]
 ---

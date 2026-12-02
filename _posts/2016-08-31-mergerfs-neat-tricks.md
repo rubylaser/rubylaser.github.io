@@ -2,9 +2,7 @@
 title: 'MergerFS neat tricks'
 date: '2016-08-31T14:54:14-04:00'
 permalink: /mergerfs-neat-tricks/
-image:
-  path: /assets/img/posts/mergerfs-neat-tricks/cover.webp
-  alt: "A cloaked traveler adjusts a sluice gate that directs water into channels across a field"
+image: /assets/img/posts/mergerfs-neat-tricks/flexible-working-spring-mergerfs.jpg
 categories: [mergerfs, union]
 ---
 

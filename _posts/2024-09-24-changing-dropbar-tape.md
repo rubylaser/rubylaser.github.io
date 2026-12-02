@@ -1,9 +1,7 @@
 ---
 title: "Upgrading My Canyon Endurace CF7: New Dropbar and Bartape"
 date: 2024-09-24
-image:
-  path: /assets/img/posts/changing-dropbar-tape/cover.webp
-  alt: "A cloaked traveler wraps new tape on the handlebars of a gravel bike leaning on a fence"
+image: /assets/img/posts/changing-dropbar-tape/IMG_5345.webp
 categories: [cycling, bike-upgrades, gravel-riding]
 tags: [Canyon Endurace, Dropbar, Bike Maintenance]
 ---

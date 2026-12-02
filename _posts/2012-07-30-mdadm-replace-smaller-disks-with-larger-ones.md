@@ -6,9 +6,6 @@ permalink: /mdadm-replace-smaller-disks-with-larger-ones/
 categories:
     - linux
     - mdadm
-image:
-  path: /assets/img/posts/mdadm-replace-smaller-disks-with-larger-ones/cover.webp
-  alt: "A cloaked traveler rolls a large barrel up a ramp onto a wagon loaded with smaller barrels"
 ---
 
 Here’s a quick example to show you. I made a (3) disk RAID5 in VBox with 1GB disks (/dev/sd\[bcd\]1). Then, I’ll replace each one with 2GB disks (/dev/sd\[efg\]1). As a sidenote, this is a risky process, and you should have a good, verified backup before you proceed.

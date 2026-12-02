@@ -2,9 +2,7 @@
 title: 'Home Hyper-V Server'
 date: '2014-09-25T18:27:07-04:00'
 permalink: /home-hyper-v-server/
-image:
-  path: /assets/img/posts/home-hyper-v-server/cover.webp
-  alt: "A cloaked traveler walks toward a large timber pavilion sheltering several small cottages"
+image: /assets/img/posts/home-hyper-v-server/rQ9u2dF.jpg
 categories: [home, hyper-v, server, virtualization]
 ---
 

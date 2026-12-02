@@ -3,9 +3,7 @@ title: 'Encrypted External Drive'
 date: '2012-11-19T08:00:00-05:00'
 description: 'I wanted to extend my backup strategy to include rotating a couple encrypted disks offsite for another layer to backup my family videos and pictures.  Here are the steps I used to do that on Ubuntu 12.04 Server.'
 permalink: /encrypted-external-drive/
-image:
-  path: /assets/img/posts/encrypted-external-drive/cover.webp
-  alt: "A cloaked traveler opens an iron strongbox on a rock beside a country road"
+image: /assets/img/posts/encrypted-external-drive/luks-logo.png
 categories: [linux, ubuntu]
 tags: [encryption]
 ---

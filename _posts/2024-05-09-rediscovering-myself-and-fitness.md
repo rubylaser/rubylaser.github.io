@@ -1,9 +1,7 @@
 ---
 title: "Rediscovering Cycling: A Journey of Fitness, Freedom, and Healing"
 date: 2024-05-09
-image:
-  path: /assets/img/posts/rediscovering-myself-and-fitness/cover.webp
-  alt: "A cloaked traveler rides a bicycle up a winding gravel road through rolling hills"
+image: /assets/img/posts/rediscovering-myself-and-fitness/cover.jpg
 categories: lifestyle
 tags: [cycling, fitness, recovery, personal growth]
 ---

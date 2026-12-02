@@ -3,9 +3,7 @@ title: "SnapRAID + mergerfs on Ubuntu 24.04: a modern, flexible home storage sta
 date: 2026-01-18
 categories: [linux, ubuntu, snapraid, mergerfs, homelab, storage]
 tags: [snapraid, mergerfs, jbod, parity, fuse, ext4]
-image:
-  path: /assets/img/posts/snapraid-mergerfs-on-ubuntu-24.04/cover.webp
-  alt: "A cloaked traveler walks toward a row of silos joined by a conveyor to a red barn"
+image: /assets/img/posts/snapraid-mergerfs-on-ubuntu-24.04/snapraid_fileserver.webp
 ---
 
 # SnapRAID + mergerfs on Ubuntu 24.04: 
@@ -28,9 +26,6 @@ Here are some pictures of my fileserver over the years. I couldn't find any of m
 ![Fileserver 2016 2](/assets/img/shared/5BTNT68.jpg)
 ![Home Server 24 bays of storage!!!](/assets/img/shared/QjO0wft.jpg) 
 **Fileserver 2016** [Here's a link to this build](/new-home-server/)
-
-![Terminal login on the fileserver showing Ubuntu 24.04 system info, parity disk usage and the SnapRAID version](/assets/img/posts/snapraid-mergerfs-on-ubuntu-24.04/snapraid_fileserver.webp)
-_The fileserver today, running Ubuntu 24.04_
 
 [Onto my current build](/posts/home-server-update/)... A lot has changed over the years.
 

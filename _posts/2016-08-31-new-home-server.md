@@ -2,9 +2,7 @@
 title: 'New Home Server'
 date: '2016-08-31T14:35:54-04:00'
 permalink: /new-home-server/
-image:
-  path: /assets/img/posts/new-home-server/cover.webp
-  alt: "A cloaked traveler slides a lit drawer into a tall wooden cabinet of drawers in a meadow"
+image: /assets/img/posts/new-home-server/4b6czZ3.jpg
 categories: [fileserver, home]
 ---
 

@@ -1,17 +1,12 @@
 ---
 title: "Cycling Together: Strengthening Bonds with Friends and Family"
 date: 2024-07-15
-image:
-  path: /assets/img/posts/cycling-together-strengthing-bonds/cover.webp
-  alt: "Three riders cycle side by side down a gravel road toward a lake"
+image: /assets/img/posts/cycling-together-strengthing-bonds/zack-on-a-ride.jpg
 categories: [cycling]
 tags: cycling family friends outdoor-activities
 ---
 
 Cycling has evolved into more than just a personal hobby for me; it has become a cherished activity that brings friends and family closer together. From long, leisurely rides with my brother-in-law, Nick, to exhilarating adventures with my son, Jack, biking has allowed us to enjoy the great outdoors while strengthening our bonds. In this post, I want to share how cycling has enriched my relationships and provided a wonderful way to connect with nature and loved ones.
-
-![Zack in cycling glasses and helmet taking a selfie beside a country road](/assets/img/posts/cycling-together-strengthing-bonds/zack-on-a-ride.jpg)
-_Out on a summer ride_
 
 ## Riding with Nick
 

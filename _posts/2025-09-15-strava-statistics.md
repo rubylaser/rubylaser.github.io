@@ -8,9 +8,7 @@ tags:
   - self hosted
   - training
 permalink: /strava-statistics/
-image:
-  path: /assets/img/posts/strava-statistics/cover.webp
-  alt: "A cloaked traveler rests on a rock next to a bicycle, looking over winding roads at sunset"
+image: /assets/img/posts/strava-statistics/strava_stats_overview.webp
 ---
 
 # Statistics for Strava
@@ -18,9 +16,6 @@ image:
 I ride a lot, but it is easy to lose track of the bigger picture. Daily rides blur together and I tend to focus on what went wrong or what hurt the most. I wanted a way to see the longer story and track how my riding has changed over time and leverage all the data from my headunit to Strava. Setting up [statistics-for-strava](https://github.com/robiningelbrecht/statistics-for-strava) gave me that view.  
 
 I spun up the tool on my server and connected it with my Strava account. The setup took some trial and error, but once the data started pulling in, the dashboard gave me clear insight into my patterns. I now have a page that automatically updates with my rides and gives me more context than the default Strava app.  
-
-![Statistics for Strava dashboard showing recent activities, weekly distance and a heart rate zone chart](/assets/img/posts/strava-statistics/strava_stats_overview.webp)
-_The Statistics for Strava dashboard on my server_
 
 The first thing that stood out was my mileage over the past year. I could see which months I pushed harder and which ones fell flat. Elevation gain told another story and showed me that most of my climbing has been packed into a handful of weeks. Seeing the totals made me more aware of when I am slacking and when I am on pace to reach my goals.  
 

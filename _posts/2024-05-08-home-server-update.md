@@ -1,9 +1,7 @@
 ---
 title: "Evolving My Home Server: A Journey Through Hardware and Software"
 date: 2024-05-08
-image:
-  path: /assets/img/posts/home-server-update/cover.webp
-  alt: "A cloaked traveler stands on a hilltop beside a tall dark stone monolith, with smaller ones along the path"
+image: /assets/img/posts/home-server-update/rack-front-2024.jpg
 categories: technology
 tags: [home server, proxmox, zfs, snapraid, mergerfs, docker, hardware]
 ---
