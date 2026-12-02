@@ -2,7 +2,9 @@
 title: 'Spin Down Idle Hard Disks Without /etc/hdparm.conf'
 date: '2014-02-04T08:00:00-05:00'
 permalink: /spin-down-idle-hard-disks-without-hdparm/
-image: /assets/img/posts/spin-down-idle-hard-disks-without-hdparm/hard-drive-stop.jpg
+image:
+  path: /assets/img/posts/spin-down-idle-hard-disks-without-hdparm/cover.webp
+  alt: "A cloaked traveler walks past a row of windmills at dusk, one still turning and the rest at rest"
 categories: [disk, idle, ubuntu]
 ---
 
