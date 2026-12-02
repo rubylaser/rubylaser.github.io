@@ -2,7 +2,9 @@
 title: 'Unifi Controller on Docker'
 date: '2016-01-15T00:09:01-05:00'
 permalink: /unifi-controller-on-docker/
-image: /assets/img/posts/unifi-controller-on-docker/Docker-logo-011-220x162.png
+image:
+  path: /assets/img/posts/unifi-controller-on-docker/cover.webp
+  alt: "UniFi Network dashboard showing the UCG Fiber gateway, internet latency graph and top clients"
 categories: [docker, unifi]
 ---
 
