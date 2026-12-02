@@ -2,7 +2,9 @@
 title: 'Spindown SAS disks'
 date: '2017-10-05T00:19:04-04:00'
 permalink: /spindown-sas-disks/
-image: /assets/img/posts/spindown-sas-disks/spin1.jpg
+image:
+  path: /assets/img/posts/spindown-sas-disks/cover.webp
+  alt: "Terminal showing sdparm reading and setting the SCT and STANDBY timers on a SAS disk"
 categories: [linux, spindown]
 ---
 

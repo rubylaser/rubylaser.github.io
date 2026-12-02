@@ -2,7 +2,9 @@
 title: 'Ubuntu AUFS NFS Export'
 date: '2013-10-05T11:33:28-04:00'
 permalink: /ubuntu-aufs-nfs-export/
-image: /assets/img/posts/ubuntu-aufs-nfs-export/11378005-export-cars-from-usa.jpg
+image:
+  path: /assets/img/posts/ubuntu-aufs-nfs-export/cover.webp
+  alt: "Terminal showing nfs-kernel-server setup and the /etc/exports line for /storage"
 categories: [aufs, fileserver, linux, nfs, snapraid, ubuntu]
 ---
 

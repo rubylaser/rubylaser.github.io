@@ -1,7 +1,9 @@
 ---
 title: "Adding a Second UPS to my homelab"
 date: 2025-01-10
-image: /assets/img/posts/adding-a-second-ups-to-homelab/2nd_ups.png
+image:
+  path: /assets/img/posts/adding-a-second-ups-to-homelab/cover.webp
+  alt: "Two rack-mount storage servers above a rack-mount UPS with a lit blue display"
 categories: [linux, proxmox, ups, homelab]
 tags: [nut, apcupsd, truenas, homelab]
 ---

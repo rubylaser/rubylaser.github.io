@@ -2,7 +2,9 @@
 title: 'MergerFS neat tricks'
 date: '2016-08-31T14:54:14-04:00'
 permalink: /mergerfs-neat-tricks/
-image: /assets/img/posts/mergerfs-neat-tricks/flexible-working-spring-mergerfs.jpg
+image:
+  path: /assets/img/posts/mergerfs-neat-tricks/cover.webp
+  alt: "Terminal showing xattr -l .mergerfs listing the pool's runtime settings"
 categories: [mergerfs, union]
 ---
 

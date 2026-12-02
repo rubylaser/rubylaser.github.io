@@ -2,7 +2,9 @@
 title: 'Increasing the size of mdadm RAID1 disks'
 date: '2012-02-21T08:00:00-05:00'
 permalink: /increasing-the-size-of-mdadm-raid1-disks/
-image: /assets/img/posts/increasing-the-size-of-mdadm-raid1-disks/ct06158TBPlatten_84415-ll-jg_PR.jpg
+image:
+  path: /assets/img/posts/increasing-the-size-of-mdadm-raid1-disks/cover.webp
+  alt: "Terminal showing cat /proc/mdstat with the md1 RAID1 array degraded to [U_]"
 categories: [linux, mdadm]
 ---
 

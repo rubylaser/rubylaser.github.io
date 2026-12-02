@@ -2,7 +2,9 @@
 title: 'Spin Down Idle Hard Disks Without /etc/hdparm.conf'
 date: '2014-02-04T08:00:00-05:00'
 permalink: /spin-down-idle-hard-disks-without-hdparm/
-image: /assets/img/posts/spin-down-idle-hard-disks-without-hdparm/hard-drive-stop.jpg
+image:
+  path: /assets/img/posts/spin-down-idle-hard-disks-without-hdparm/cover.webp
+  alt: "The disk_spindown.sh script checking drive state and spinning idle disks down with hdparm -y"
 categories: [disk, idle, ubuntu]
 ---
 
