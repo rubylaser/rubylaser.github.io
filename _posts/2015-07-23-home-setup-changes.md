@@ -2,7 +2,9 @@
 title: 'Home Setup Changes'
 date: '2015-07-23T19:36:07-04:00'
 permalink: /home-setup-changes/
-image: /assets/img/posts/home-setup-changes/virtualize_it.jpg
+image:
+  path: /assets/img/posts/home-setup-changes/cover.webp
+  alt: "A cloaked traveler surveys an open workshop being rearranged, with tools and lumber outside"
 categories: [home, snapraid, virtualization]
 ---
 
