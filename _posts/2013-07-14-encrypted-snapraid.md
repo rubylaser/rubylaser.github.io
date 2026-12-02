@@ -2,7 +2,9 @@
 title: 'Encrypted SnapRAID'
 date: '2013-07-14T23:19:25-04:00'
 permalink: /encrypted-snapraid/
-image: /assets/img/posts/encrypted-snapraid/encrypted_snapraid.jpg
+image:
+  path: /assets/img/posts/encrypted-snapraid/cover.webp
+  alt: "Terminal showing cryptsetup luksFormat and luksOpen on SnapRAID data and parity disks"
 categories: [mediaserver, raid, snapraid, ubuntu]
 ---
 
