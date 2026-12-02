@@ -2,7 +2,9 @@
 title: 'Automating Ubuntu 22.04 file and Docker server with Ansible'
 date: '2024-03-22T10:19:42-04:00'
 permalink: /automating-the-setup-of-ubuntu-22-04-file-and-docker-server-with-ansible/
-image: /assets/img/posts/automating-the-setup-of-ubuntu-22-04-file-and-docker-server-with-ansible/DALL·E-2024-03-22-10.12.21-An-artistic-representation-of-a-server-setup-featuring-Docker-Ansible-and-file-serving.-The-image-should-include-symbolic-elements-of-Docker-like-t.jpg
+image:
+  path: /assets/img/posts/automating-the-setup-of-ubuntu-22-04-file-and-docker-server-with-ansible/cover.webp
+  alt: "A cloaked traveler drafts plans at a table while cranes build a row of identical buildings"
 categories: [automation, fileserver, linux, mergerfs, snapraid, ubuntu]
 ---
 
