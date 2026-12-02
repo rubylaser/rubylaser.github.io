@@ -203,8 +203,8 @@ Example installation:
 ```bash
 cd /tmp
 # replace URL with the latest release artifact for your distro
-wget https://github.com/trapexit/mergerfs/releases/download/2.41.1/mergerfs_2.41.1.ubuntu-noble_amd64.deb
-dpkg -i mergerfs_2.41.1.ubuntu-noble_amd64.deb
+wget https://github.com/trapexit/mergerfs/releases/download/2.4.0/mergerfs_2.4.0.ubuntu-noble_amd64.deb
+dpkg -i mergerfs_2.4.0.ubuntu-noble_amd64.deb
 rm -f mergerfs_*.deb
 mergerfs -V
 ```
