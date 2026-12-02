@@ -2,7 +2,9 @@
 title: "Send System Email with Gmail and sSMTP"
 date: 2020-12-20
 permalink: /send-system-email-with-gmail-and-ssmtp
-image: /assets/img/posts/send-system-email-with-gmail-and-ssmtp/New_Logo_Gmail.svg.png
+image:
+  path: /assets/img/posts/send-system-email-with-gmail-and-ssmtp/cover.webp
+  alt: "An /etc/ssmtp/ssmtp.conf configured to relay mail through smtp.gmail.com:587"
 categories: technology
 tags: [linux, ssmtp, email, system administration, gmail]
 ---
