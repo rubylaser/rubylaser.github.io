@@ -97,7 +97,7 @@ SnapRAID and Docker are installed separately. If you built SnapRAID from source 
 command -v snapraid mutt docker
 ```
 
-### 2. Install the Script
+### 2. Install the Script {#install-the-script}
 
 ```bash
 cd /tmp
